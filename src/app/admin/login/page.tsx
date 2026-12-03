@@ -161,7 +161,7 @@ export default function AdminLoginPage() {
           {/* Logo */}
           <div className="mb-6 flex items-center justify-center">
             <Image
-              src="/taskbarlogo.png"
+              src={isDark ? '/taskbarlogo-white.png' : '/taskbarlogo.png'}
               alt="Le Bardo Home"
               width={160}
               height={41}
