@@ -180,10 +180,10 @@ export function Footer() {
         <div className="relative md:hidden px-5 pt-8 pb-8 flex flex-col gap-8" style={{ zIndex: 2 }}>
           <div className="flex flex-col items-center text-center gap-3">
             <Link href="/">
-              <img src="/smalllogo-white.png" alt="M&F Meubles" className="h-12 w-auto object-contain" />
+              <img src="/smalllogo-white.png" alt="Le Bardo Home" className="h-14 w-auto object-contain" />
             </Link>
             <p className="text-xs text-white/50 leading-relaxed max-w-xs">
-              Maison de mobilier contemporain et d&apos;art de vivre à Kouba, Alger. Lignes pures, confort d&apos;exception.
+              Maison de mobilier contemporain et d&apos;art de vivre à Sidi M&apos;Hamed, Alger. Lignes pures, confort d&apos;exception.
             </p>
           </div>
 
@@ -200,15 +200,15 @@ export function Footer() {
           </div>
 
           <div className="rounded-2xl overflow-hidden border border-white/10 h-36 w-full opacity-80">
-            <iframe title="M&F Meubles Maps" src={mapSrc} className="w-full h-full border-0" loading="lazy" referrerPolicy="strict-origin-when-cross-origin" />
+            <iframe title="Le Bardo Home Maps" src={mapSrc} className="w-full h-full border-0" loading="lazy" referrerPolicy="strict-origin-when-cross-origin" />
           </div>
 
           <div className="flex justify-center gap-3">
             {[
-              { href: siteConfig.instagram_url || 'https://www.instagram.com/mfmeubles/', label: 'Instagram', icon: <Instagram size={15} /> },
-              { href: siteConfig.facebook_url || 'https://www.facebook.com/profile.php?id=100063579698712&locale=fr_FR', label: 'Facebook', icon: <Facebook size={15} /> },
-              { href: siteConfig.tiktok_url || 'https://www.tiktok.com/@mfmeubleskouba', label: 'TikTok', icon: <TikTokIcon className="w-3.5 h-3.5" /> },
-              { href: 'https://maps.app.goo.gl/PgX4a88fpg7dPQkFA', label: 'Avis Google', icon: <Youtube size={15} /> },
+              { href: siteConfig.instagram_url || 'https://www.instagram.com/lebardohome/', label: 'Instagram', icon: <Instagram size={15} /> },
+              { href: siteConfig.facebook_url || 'https://www.facebook.com', label: 'Facebook', icon: <Facebook size={15} /> },
+              { href: siteConfig.tiktok_url || 'https://www.tiktok.com', label: 'TikTok', icon: <TikTokIcon className="w-3.5 h-3.5" /> },
+              { href: siteConfig.youtube_url || 'https://maps.app.goo.gl/ChNr7a8y8A5ytSfe7', label: 'Avis Google', icon: <Youtube size={15} /> },
             ].map((s) => (
               <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.label}
                 className="w-9 h-9 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-white/70 hover:bg-white/20 transition-all">
@@ -217,7 +217,7 @@ export function Footer() {
             ))}
           </div>
 
-          <p className="text-center text-[11px] text-white/30">© 2026 M&amp;F Meubles. Tous droits réservés.</p>
+          <p className="text-center text-[11px] text-white/30">© 2026 Le Bardo Home. Tous droits réservés.</p>
         </div>
 
         {/* ── DESKTOP ── */}
@@ -229,10 +229,10 @@ export function Footer() {
               {/* Logo + brand name side by side */}
               <div>
                 <Link href="/" className="inline-flex items-center gap-3 mb-4 group">
-                  <img src="/smalllogo-white.png" alt="M&F Meubles" className="h-12 w-auto object-contain opacity-95 group-hover:opacity-100 transition-opacity" />
+                  <img src="/smalllogo-white.png" alt="Le Bardo Home" className="h-14 w-auto object-contain opacity-95 group-hover:opacity-100 transition-opacity" />
                   <div className="flex flex-col leading-tight">
-                    <span className="font-serif italic text-white/85 text-sm tracking-wide">M&amp;F Meubles</span>
-                    <span className="font-sans text-white/35 text-[9px] uppercase tracking-[3px]">Showroom · Kouba, Alger</span>
+                    <span className="font-serif italic text-white/85 text-sm tracking-wide">Le Bardo Home</span>
+                    <span className="font-sans text-white/35 text-[9px] uppercase tracking-[3px]">Showroom · Sidi M&apos;Hamed, Alger</span>
                   </div>
                 </Link>
                 <p className="text-sm text-white/45 max-w-sm leading-relaxed">
@@ -277,10 +277,10 @@ export function Footer() {
                 </div>
                 <div className="flex gap-2 mt-8">
                   {[
-                    { href: siteConfig.instagram_url || 'https://www.instagram.com/mfmeubles/', label: 'Instagram', icon: <Instagram size={13} /> },
-                    { href: siteConfig.facebook_url || 'https://www.facebook.com/profile.php?id=100063579698712&locale=fr_FR', label: 'Facebook', icon: <Facebook size={13} /> },
-                    { href: siteConfig.tiktok_url || 'https://www.tiktok.com/@mfmeubleskouba', label: 'TikTok', icon: <TikTokIcon className="w-3 h-3" /> },
-                    { href: 'https://maps.app.goo.gl/PgX4a88fpg7dPQkFA', label: 'Avis Google', icon: <Youtube size={13} /> },
+                    { href: siteConfig.instagram_url || 'https://www.instagram.com/lebardohome/', label: 'Instagram', icon: <Instagram size={13} /> },
+                    { href: siteConfig.facebook_url || 'https://www.facebook.com', label: 'Facebook', icon: <Facebook size={13} /> },
+                    { href: siteConfig.tiktok_url || 'https://www.tiktok.com', label: 'TikTok', icon: <TikTokIcon className="w-3 h-3" /> },
+                    { href: siteConfig.youtube_url || 'https://maps.app.goo.gl/ChNr7a8y8A5ytSfe7', label: 'Avis Google', icon: <Youtube size={13} /> },
                   ].map((s) => (
                     <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.label}
                       className="w-8 h-8 rounded-full bg-white/8 border border-white/12 flex items-center justify-center text-white/50 hover:bg-white/18 hover:text-white transition-all">
@@ -359,7 +359,7 @@ export function Footer() {
               <div>
                 <h3 className="text-[11px] uppercase tracking-[2.5px] text-white/35 font-semibold mb-4">Localisation</h3>
                 <div className="rounded-2xl overflow-hidden border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.5)] opacity-85 hover:opacity-100 transition-opacity duration-300" style={{ height: 190 }}>
-                  <iframe title="Showroom Maps" src={mapSrc} className="w-full h-full border-0" loading="lazy" referrerPolicy="strict-origin-when-cross-origin" />
+                  <iframe title="Showroom Le Bardo Home Maps" src={mapSrc} className="w-full h-full border-0" loading="lazy" referrerPolicy="strict-origin-when-cross-origin" />
                 </div>
                 <p className="text-xs text-white/35 leading-snug mt-2">{siteConfig.address}</p>
               </div>
@@ -368,7 +368,7 @@ export function Footer() {
 
             {/* Bottom legal */}
             <div className="mt-14 pt-6 border-t border-white/10 flex flex-col md:flex-row justify-between items-center text-[11px] text-white/25 gap-3">
-              <p>© 2026 M&amp;F Meubles. Tous droits réservés.</p>
+              <p>© 2026 Le Bardo Home. Tous droits réservés.</p>
               <div className="flex gap-6">
                 <Link href="/about" className="hover:text-white/60 transition-colors">Notre histoire</Link>
                 <Link href="/contact" className="hover:text-white/60 transition-colors">Contactez-nous</Link>

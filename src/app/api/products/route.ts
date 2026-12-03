@@ -55,7 +55,7 @@ function mapDbProduct(item: any): Product {
     image: imgs[0],
     images: imgs,
     category: item.category || 'sofas',
-    brand: item.brand || "M&F Meubles",
+    brand: item.brand || "Le Bardo Home",
     featured: true,
     finishes: DEFAULT_FINISHES,
     features: DEFAULT_FEATURES,

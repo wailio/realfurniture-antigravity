@@ -56,7 +56,7 @@ const SITE_PAGES: SitePage[] = [
         key: 'hero',
         label: 'Hero Section',
         fields: [
-          { key: 'hero_eyebrow', label: 'Texte d\'accroche (eyebrow)', type: 'text', placeholder: "M&F MEUBLES · MAISON DE DESIGN", hint: 'Petit texte en majuscules au-dessus du titre' },
+          { key: 'hero_eyebrow', label: 'Texte d\'accroche (eyebrow)', type: 'text', placeholder: "LE BARDO HOME · MAISON DE DESIGN", hint: 'Petit texte en majuscules au-dessus du titre' },
           { key: 'hero_subheading', label: 'Intro du titre', type: 'text', placeholder: "L'art du confort pour" },
           { key: 'hero_heading', label: 'Titre principal (grand)', type: 'text', placeholder: "espaces d'exception" },
           { key: 'hero_subtitle', label: 'Sous-titre / description', type: 'textarea', placeholder: 'Matières nobles, proportions sculpturales...' },
@@ -100,9 +100,9 @@ const SITE_PAGES: SitePage[] = [
         key: 'coordonnees',
         label: 'Coordonnées',
         fields: [
-          { key: 'phone', label: 'Téléphone affiché', type: 'text', placeholder: '0561 71 91 00', hint: 'Affiché dans l\'en-tête et la page contact' },
-          { key: 'whatsapp', label: 'Numéro WhatsApp', type: 'text', placeholder: '213561719100', hint: 'Sans + ni espaces (ex: 213561719100)' },
-          { key: 'email', label: 'Adresse email', type: 'text', placeholder: 'contact@exemple.com' },
+          { key: 'phone', label: 'Téléphone affiché', type: 'text', placeholder: '0550 85 86 85', hint: 'Affiché dans l\'en-tête et la page contact' },
+          { key: 'whatsapp', label: 'Numéro WhatsApp', type: 'text', placeholder: '213550858685', hint: 'Sans + ni espaces (ex: 213550858685)' },
+          { key: 'email', label: 'Adresse email', type: 'text', placeholder: 'contact@lebardohome.dz' },
         ],
       },
       {
@@ -160,12 +160,12 @@ const SITE_PAGES: SitePage[] = [
         key: 'liens',
         label: 'Liens & Handles',
         fields: [
-          { key: 'instagram', label: 'Instagram — Handle', type: 'text', placeholder: 'mfmeubles', hint: 'Sans @, juste le nom d\'utilisateur' },
-          { key: 'instagram_url', label: 'Instagram — URL', type: 'url', placeholder: 'https://www.instagram.com/mfmeubles/' },
-          { key: 'facebook_url', label: 'Facebook — URL', type: 'url', placeholder: 'https://www.facebook.com/profile.php?id=100063579698712&locale=fr_FR' },
-          { key: 'tiktok', label: 'TikTok — Handle', type: 'text', placeholder: '@mfmeubleskouba' },
-          { key: 'tiktok_url', label: 'TikTok — URL', type: 'url', placeholder: 'https://www.tiktok.com/@mfmeubleskouba' },
-          { key: 'youtube_url', label: 'Lien Google Reviews / Maps', type: 'url', placeholder: 'https://maps.app.goo.gl/PgX4a88fpg7dPQkFA' },
+          { key: 'instagram', label: 'Instagram — Handle', type: 'text', placeholder: 'lebardohome', hint: 'Sans @, juste le nom d\'utilisateur' },
+          { key: 'instagram_url', label: 'Instagram — URL', type: 'url', placeholder: 'https://www.instagram.com/lebardohome/' },
+          { key: 'facebook_url', label: 'Facebook — URL', type: 'url', placeholder: 'https://www.facebook.com' },
+          { key: 'tiktok', label: 'TikTok — Handle', type: 'text', placeholder: 'tiktok.com' },
+          { key: 'tiktok_url', label: 'TikTok — URL', type: 'url', placeholder: 'https://www.tiktok.com' },
+          { key: 'youtube_url', label: 'Lien Google Reviews / Maps', type: 'url', placeholder: 'https://maps.app.goo.gl/ChNr7a8y8A5ytSfe7' },
         ],
       },
     ],
@@ -181,7 +181,7 @@ const SITE_PAGES: SitePage[] = [
         label: 'Textes du footer',
         fields: [
           { key: 'footer_tagline', label: 'Tagline', type: 'text', placeholder: "Mobilier d'exception pour intérieurs modernes" },
-          { key: 'footer_brand_desc', label: 'Description marque', type: 'textarea', placeholder: "M&F Meubles : votre partenaire en mobilier haut de gamme à Kouba, Alger." },
+          { key: 'footer_brand_desc', label: 'Description marque', type: 'textarea', placeholder: "Le Bardo Home : votre partenaire en mobilier haut de gamme à Sidi M'Hamed, Alger." },
           { key: 'newsletter_title', label: 'Newsletter — Titre', type: 'text', placeholder: 'Nouveautés | Arrivages' },
           { key: 'newsletter_subtitle', label: 'Newsletter — Sous-titre', type: 'text', placeholder: 'Recevez nos nouvelles collections en avant-première' },
         ],
@@ -201,7 +201,7 @@ const SITE_PAGES: SitePage[] = [
         key: 'balises',
         label: 'Balises et métadonnées',
         fields: [
-          { key: 'meta_title', label: 'Meta Title', type: 'text', placeholder: "M&F Meubles | Mobilier & Design d'Exception · Kouba, Alger", hint: 'Idéalement 50–60 caractères' },
+          { key: 'meta_title', label: 'Meta Title', type: 'text', placeholder: "Le Bardo Home | Mobilier & Design d'Exception · Sidi M'Hamed, Alger", hint: 'Idéalement 50–60 caractères' },
           { key: 'meta_description', label: 'Meta Description', type: 'textarea', hint: 'Idéalement 150–160 caractères. Apparaît dans Google.' },
         ],
         imageFields: [
@@ -242,7 +242,11 @@ export default function AdminWebsiteInfoPage() {
   // ─── Load config ─────────────────────────────────────────────────────────
   const loadConfig = useCallback(async () => {
     try {
-      const cached = typeof window !== 'undefined' ? localStorage.getItem('chateau_site_config') : null
+      if (typeof window !== 'undefined') {
+        localStorage.removeItem('chateau_site_config')
+        localStorage.removeItem('mf_site_config')
+      }
+      const cached = typeof window !== 'undefined' ? localStorage.getItem('lebardohome_site_config') : null
       if (cached) {
         setData(prev => ({ ...prev, ...JSON.parse(cached) }))
       }
@@ -255,7 +259,7 @@ export default function AdminWebsiteInfoPage() {
         const merged = { ...DEFAULT_SITE_CONFIG, ...cfg }
         setData(merged)
         try {
-          localStorage.setItem('chateau_site_config', JSON.stringify(merged))
+          localStorage.setItem('lebardohome_site_config', JSON.stringify(merged))
         } catch {}
       }
     } catch {
@@ -281,7 +285,7 @@ export default function AdminWebsiteInfoPage() {
       if (json.config) {
         setData(prev => ({ ...prev, ...json.config }))
         try {
-          localStorage.setItem('chateau_site_config', JSON.stringify(json.config))
+          localStorage.setItem('lebardohome_site_config', JSON.stringify(json.config))
         } catch {}
       }
 

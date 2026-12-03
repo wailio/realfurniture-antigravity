@@ -350,10 +350,10 @@ export default function AdminDashboard() {
               transition: 'color 0.3s ease',
             }}
           >
-            Tableau de bord <span style={{ fontWeight: 800, color: isDark ? '#FFFFFF' : '#0F172A' }}>• M&amp;F Meubles</span>
+            Tableau de bord <span style={{ fontWeight: 800, color: isDark ? '#FFFFFF' : '#0F172A' }}>• Le Bardo Home</span>
           </h1>
           <p className="tnum" style={{ fontSize: 11.5, color: isDark ? 'rgba(235,235,245,0.6)' : '#64748B', marginTop: 2, transition: 'color 0.3s ease' }}>
-            {dayLabel.charAt(0).toUpperCase() + dayLabel.slice(1)} • Showroom Kouba
+            {dayLabel.charAt(0).toUpperCase() + dayLabel.slice(1)} • Showroom Sidi M&apos;Hamed
           </p>
         </div>
 
@@ -652,7 +652,7 @@ export default function AdminDashboard() {
                   },
                   {
                     title: 'Paramètres & Horaires Showroom',
-                    desc: 'Coordonnées Kouba, téléphones',
+                    desc: "Coordonnées Sidi M'Hamed, téléphones",
                     href: '/admin/website-info',
                     icon: Sliders,
                   },
@@ -769,7 +769,7 @@ export default function AdminDashboard() {
                   {[
                     { label: 'Formulaire devis en ligne', pct: 60, count: Math.round(leadsTotal * 0.6) },
                     { label: 'WhatsApp direct', pct: 25, count: Math.round(leadsTotal * 0.25) },
-                    { label: 'Visite Showroom Kouba', pct: 15, count: Math.round(leadsTotal * 0.15) },
+                    { label: "Visite Showroom Sidi M'Hamed", pct: 15, count: Math.round(leadsTotal * 0.15) },
                   ].map((src, i) => (
                     <div key={i}>
                       <div className="flex justify-between items-baseline text-xs mb-1">

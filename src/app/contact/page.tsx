@@ -19,9 +19,9 @@ function ShowroomMap() {
       <div className="flex items-center justify-between px-4 py-3 bg-white border-b border-neutral-200/80 text-xs font-sans">
         <div className="flex items-center gap-2">
           <MapPin className="w-3.5 h-3.5 text-neutral-600" />
-          <span className="font-semibold text-neutral-900 text-[12px]">M&amp;F Meubles — Showroom Kouba</span>
+          <span className="font-semibold text-neutral-900 text-[12px]">Le Bardo Home — Showroom Sidi M&apos;Hamed</span>
         </div>
-        <span className="text-[11px] text-neutral-400">Kouba, Algiers, Algeria, 16311</span>
+        <span className="text-[11px] text-neutral-400">Sidi M&apos;Hamed, Alger 16000</span>
       </div>
       <div className="relative w-full h-[200px] sm:h-[230px] overflow-hidden">
         <iframe 
@@ -32,11 +32,11 @@ function ShowroomMap() {
           allowFullScreen 
           loading="lazy" 
           referrerPolicy="strict-origin-when-cross-origin" 
-          title="M&F Meubles Showroom Kouba" 
+          title="Le Bardo Home Showroom Sidi M'Hamed" 
           className="w-full h-full" 
         />
         <a 
-          href="https://maps.app.goo.gl/PgX4a88fpg7dPQkFA" 
+          href="https://maps.app.goo.gl/ChNr7a8y8A5ytSfe7" 
           target="_blank" 
           rel="noopener noreferrer" 
           className="absolute bottom-3 right-3 z-10 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-neutral-900 text-white text-[11px] font-semibold hover:bg-neutral-800 transition-all shadow-sm"
@@ -148,7 +148,7 @@ function ContactContent() {
 
     if (stars >= 3) {
       if (reviewText.trim()) copyReviewText(reviewText.trim());
-      const googleReviewUrl = 'https://maps.app.goo.gl/PgX4a88fpg7dPQkFA';
+      const googleReviewUrl = 'https://maps.app.goo.gl/ChNr7a8y8A5ytSfe7';
       try {
         window.open(googleReviewUrl, '_blank', 'noopener,noreferrer');
       } catch {}
@@ -312,7 +312,7 @@ function ContactContent() {
                     <div>
                       <h4 className="text-xl font-bold text-neutral-900 mb-1">Message envoyé avec succès !</h4>
                       <p className="text-sm text-neutral-500 max-w-sm mx-auto leading-relaxed">
-                        Merci. Un conseiller M&amp;F Meubles vous contactera très bientôt.
+                        Merci. Un conseiller Le Bardo Home vous contactera très bientôt.
                       </p>
                     </div>
 
@@ -373,7 +373,7 @@ function ContactContent() {
                                 placeholder={
                                   reviewRating <= 2
                                     ? "Expliquez-nous ce qui n'a pas convenu..."
-                                    : "Partagez votre expérience avec M&F Meubles..."
+                                    : "Partagez votre expérience avec Le Bardo Home..."
                                 }
                                 className="w-full bg-white border border-neutral-200 rounded-xl p-3 text-sm text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:border-neutral-900 transition-colors resize-none"
                               />
@@ -455,7 +455,7 @@ function ContactContent() {
 
                               <div className="pt-1 flex flex-col sm:flex-row items-center justify-center gap-2.5">
                                 <a
-                                  href="https://maps.app.goo.gl/PgX4a88fpg7dPQkFA"
+                                  href="https://maps.app.goo.gl/ChNr7a8y8A5ytSfe7"
                                   target="_blank"
                                   rel="noopener noreferrer"
                                   className="inline-flex items-center gap-1.5 px-4 py-2 bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold rounded-full transition-all shadow-sm"

@@ -69,14 +69,14 @@ export interface SiteConfig {
 }
 
 export const DEFAULT_SITE_CONFIG: SiteConfig = {
-  phone: '0797 59 30 79',
-  whatsapp: '213797593079',
-  email: 'mf.meuble.kouba@gmail.com',
-  address: 'M&F Meubles, Kouba, Algiers, Algeria, 16311',
-  hours: '6j/7 · 08h30 – 19h00 (Fermé le vendredi)',
-  maps_embed_url: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3197.9859247874274!2d3.07651347583487!3d36.72289927226924!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128fadd15a1404d7%3A0xe033d167d05c196f!2sM%26F%20Meubles!5e0!3m2!1sfr!2sdz!4v1795266510762!5m2!1sfr!2sdz',
+  phone: '0550 85 86 85',
+  whatsapp: '213550858685',
+  email: 'contact@lebardohome.dz',
+  address: "Sidi M'Hamed, Alger 16000, Algérie",
+  hours: '6j/7 · 09h00 – 19h00 (Fermé le vendredi)',
+  maps_embed_url: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3196.3896528844484!2d3.047718299999999!3d36.7612188!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128fb34815af4b6d%3A0x66d0f78300d9008d!2sLe%20Bardo%20Home!5e0!3m2!1sfr!2sdz!4v1796332607100!5m2!1sfr!2sdz',
 
-  hero_eyebrow: "M&F MEUBLES · MOBILIER & DESIGN D'EXCEPTION",
+  hero_eyebrow: "LE BARDO HOME · MOBILIER & DESIGN D'EXCEPTION",
   hero_subheading: "L'art du confort pour",
   hero_heading: "espaces d'exception",
   hero_subtitle: 'Matières nobles, proportions sculpturales et finitions artisanales pensées pour sublimer vos espaces de vie.',
@@ -84,22 +84,22 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
   hero_image_1: '/hero/hero-1.jpg',
   hero_image_2: '/hero/hero-2.jpg',
 
-  promo_bar: 'Livraison + montage dans les 69 wilayas · Showroom d\'exception à Kouba (Alger)',
+  promo_bar: "Livraison + montage dans les 69 wilayas · Showroom à Sidi M'Hamed (Alger)",
 
-  review_1_name: 'Amina Mina, Alger',
-  review_1_text: "Merci énormément M&F Meuble j'ai bien reçu ma commande et je suis très satisfait merci pour le sérieux et le professionnalisme et bonne continuation 🙏",
-  review_2_name: 'Me Khalida Mehannek',
-  review_2_text: "Achat Fluide, Parfait de bout en bout ! Service commercial attentif, réactif et sérieux. Livreurs également très pro, ponctuelle et sympathique. Je recommande sans hésiter ⭐️⭐️⭐️⭐️⭐️",
-  review_3_name: 'Nihel Rh',
-  review_3_text: "Très bonne adresse. Des meubles magnifiques avec une qualité irréprochable. Service rapide et une équipe très professionnelle. Bonne continuation.",
-  review_4_name: 'Intissar Lazoughli',
-  review_4_text: "Haut standing, un service irréprochable et un accueil chaleureux au showroom de Kouba.",
+  review_1_name: 'Sonia Rouane',
+  review_1_text: "J’ai commandé deux tables de nuit ainsi qu’une commode et je suis pleinement satisfaite de mon expérience. Le travail est soigné, la qualité est au rendez-vous et le rapport qualité-prix est excellent. Je recommande vivement !",
+  review_2_name: 'Wahiba Amied',
+  review_2_text: "J’ai commandé mon lit et des tables de chevet chez Le Bardo Home et je suis pleinement satisfaite de mon expérience, du début à la fin ! Le produit est de très belle qualité et conforme à mes attentes.",
+  review_3_name: 'Sihem Bella',
+  review_3_text: "Je vous remercie infiniment pour votre service. La qualité du meuble est extrêmement magnifique, je recommande votre magasin les yeux fermés.",
+  review_4_name: 'Client vérifié · Alger',
+  review_4_text: "Très belle découverte au showroom Le Bardo Home à Sidi M'Hamed : chambres, armoires et finitions d'une grande élégance.",
 
   about_tagline: "L'Art du Mobilier d'Exception",
-  about_philosophie: "M&F Meubles conçoit et façonne des pièces qui allient l'héritage artisanal et le design contemporain le plus pointu.",
-  about_histoire: "Fondée avec la vision d'offrir un mobilier d'excellence en Algérie, M&F Meubles s'impose comme une référence incontournable du mobilier haut de gamme.",
-  about_histoire_2: "Chaque collection est le fruit d'un dialogue entre nos artisans et les grands courants du design international.",
-  about_histoire_3: "Nous sélectionnons rigoureusement nos matériaux pour vous offrir durabilité, confort et élégance intemporelle.",
+  about_philosophie: "Le Bardo Home conçoit et sélectionne des pièces qui allient l'élégance intemporelle et le design contemporain le plus pointu.",
+  about_histoire: "Fondée avec la vision d'offrir un mobilier d'excellence en Algérie, Le Bardo Home s'impose comme une référence incontournable de l'ameublement et de la décoration à Alger.",
+  about_histoire_2: "Chaque collection est le fruit d'un dialogue entre notre savoir-faire et les grands courants du design international.",
+  about_histoire_3: "Nous sélectionnons rigoureusement nos matériaux pour vous offrir durabilité, confort et raffinement au quotidien.",
   about_image: '/images/locationim.jpg',
 
   valeur_1_title: 'Excellence',
@@ -109,21 +109,21 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
   valeur_3_title: 'Service Client',
   valeur_3_text: "Un accompagnement personnalisé du début à la fin, du conseil showroom jusqu'à l'installation chez vous.",
 
-  instagram: 'mfmeubles',
-  instagram_url: 'https://www.instagram.com/mfmeubles/',
-  facebook_url: 'https://www.facebook.com/profile.php?id=100063579698712&locale=fr_FR',
-  tiktok: '@mfmeubleskouba',
-  tiktok_url: 'https://www.tiktok.com/@mfmeubleskouba',
-  youtube_url: 'https://maps.app.goo.gl/PgX4a88fpg7dPQkFA',
+  instagram: 'lebardohome',
+  instagram_url: 'https://www.instagram.com/lebardohome/',
+  facebook_url: 'https://www.facebook.com',
+  tiktok: 'tiktok.com',
+  tiktok_url: 'https://www.tiktok.com',
+  youtube_url: 'https://maps.app.goo.gl/ChNr7a8y8A5ytSfe7',
 
   footer_tagline: "Mobilier d'exception pour intérieurs modernes",
-  footer_brand_desc: "M&F Meubles : votre partenaire d'excellence en mobilier haut de gamme et design à Kouba, Alger.",
+  footer_brand_desc: "Le Bardo Home : votre partenaire d'excellence en mobilier haut de gamme et décoration à Sidi M'Hamed, Alger.",
   newsletter_title: 'Nouveautés | Arrivages',
   newsletter_subtitle: 'Recevez nos nouvelles collections en avant-première',
   logo_url: '/taskbarlogo.png',
 
-  meta_title: "M&F Meubles | Mobilier & Design d'Exception · Kouba, Alger",
-  meta_description: "M&F Meubles à Kouba, Alger : Salons d'exception, salles à manger sculptées et mobilier haut de gamme façonnés pour sublimer vos intérieurs.",
+  meta_title: "Le Bardo Home | Mobilier & Design d'Exception · Sidi M'Hamed, Alger",
+  meta_description: "Le Bardo Home à Sidi M'Hamed, Alger : Chambres à coucher, salons, armoires et mobilier haut de gamme façonnés pour sublimer vos intérieurs.",
   og_image: '/hero/hero-1.jpg',
 }
 
@@ -149,7 +149,7 @@ export function getSafeMapEmbedUrl(url?: string): string {
       }
     } catch {}
   }
-  // Default fallback to M&F Meubles Showroom Kouba embed
+  // Default fallback to Le Bardo Home Showroom embed
   return DEFAULT_SITE_CONFIG.maps_embed_url;
 }
 

@@ -53,7 +53,7 @@ const DEFAULT_ORDERS: Order[] = [
     email: 'karim.hadjali@gmail.com',
     phone: '0550 44 21 98',
     subject: 'Demande Devis Salon Modulable Royal',
-    message: 'Bonjour M&F Meubles, je souhaite un devis personnalisé pour le Salon Modulable Royal en velours taupe avec livraison à Hydra, Alger. Pouvez-vous me confirmer les délais de fabrication ?',
+    message: 'Bonjour Le Bardo Home, je souhaite un devis personnalisé pour le Salon Modulable Royal en velours taupe avec livraison à Hydra, Alger. Pouvez-vous me confirmer les délais de fabrication ?',
     product: 'Salon Modulable Royal',
     status: 'new',
     created_at: new Date(Date.now() - 1000 * 60 * 60 * 4).toISOString(),
@@ -64,7 +64,7 @@ const DEFAULT_ORDERS: Order[] = [
     email: 'amina.benali@outlook.com',
     phone: '0661 72 39 40',
     subject: 'Visite Showroom & Chambre Prestige',
-    message: 'Bonjour, je prépare mon trousseau et je souhaite visiter votre showroom de Kouba ce samedi pour découvrir la Suite Parentale Prestige et les finitions noyer.',
+    message: "Bonjour, je prépare mon trousseau et je souhaite visiter votre showroom de Sidi M'Hamed ce samedi pour découvrir la Suite Parentale Prestige et les finitions noyer.",
     product: 'Suite Parentale Prestige',
     status: 'new',
     created_at: new Date(Date.now() - 1000 * 60 * 60 * 16).toISOString(),
@@ -123,7 +123,7 @@ function getWhatsAppUrl(phone: string, name: string, product?: string) {
     clean = '213' + clean
   }
   const text = encodeURIComponent(
-    `Bonjour ${name || 'cher client'},\n\nNous faisons suite à votre demande sur M&F Meubles${product ? ` pour le modèle "${product}"` : ''}.\n\nComment pouvons-nous vous accompagner aujourd'hui ?`
+    `Bonjour ${name || 'cher client'},\n\nNous faisons suite à votre demande sur Le Bardo Home${product ? ` pour le modèle "${product}"` : ''}.\n\nComment pouvons-nous vous accompagner aujourd'hui ?`
   )
   return `https://wa.me/${clean}?text=${text}`
 }

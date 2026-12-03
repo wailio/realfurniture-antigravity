@@ -70,7 +70,7 @@ function matchCategory(productCat: string | undefined, filterVal: string): boole
   return false
 }
 
-// Authentic M&F Meubles collection files for the horizontal stacked deck
+// Authentic Le Bardo Home collection files for the horizontal stacked deck
 const COLLECTION_FILES = [
   {
     name: 'Salons Modulables',

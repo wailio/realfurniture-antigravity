@@ -34,9 +34,9 @@ const sora = Sora({
 });
 
 export const metadata: Metadata = {
-  title: "M&F Meubles | Mobilier & Design d'Exception · Kouba, Alger",
+  title: "Le Bardo Home | Mobilier & Design d'Exception · Sidi M'Hamed, Alger",
   description:
-    "M&F Meubles : Salons contemporains haut de gamme, tables en marbre sculpté et mobilier d'exception confectionnés pour sublimer vos intérieurs à Alger.",
+    "Le Bardo Home à Sidi M'Hamed, Alger : Chambres à coucher, salons, armoires et mobilier d'exception façonnés pour sublimer vos intérieurs.",
   icons: {
     icon: [
       { url: "/favicon.ico" },

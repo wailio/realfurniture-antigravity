@@ -109,7 +109,7 @@ export default function AboutPage() {
 
                 <p className="text-neutral-500 text-sm md:text-base max-w-lg mt-6 leading-relaxed font-light">
                   {siteConfig.about_philosophie ||
-                    "M&F Meubles crée des pièces qui allient l'héritage artisanal algérien et le design contemporain le plus pointu."}
+                    "Le Bardo Home crée et sélectionne des pièces qui allient l'héritage artisanal algérien et le design contemporain le plus pointu."}
                 </p>
 
                 <div className="flex flex-wrap items-center gap-3 mt-8">
@@ -133,12 +133,12 @@ export default function AboutPage() {
 
             {/* Right — big logo with floating stats */}
             <LuxuryReveal variant="right" delay={200} className="lg:col-span-5 relative flex items-center justify-center">
-              <div className="relative w-full max-w-[460px] flex items-center justify-center py-8">
+              <div className="relative w-full max-w-[380px] flex items-center justify-center py-8">
                 <Image
-                  src="/images/mf-logo-new.png"
-                  alt="M&F Meubles — Logo"
-                  width={460}
-                  height={280}
+                  src="/smalllogo.png"
+                  alt="Le Bardo Home — Logo"
+                  width={420}
+                  height={420}
                   className="w-full h-auto object-contain opacity-[0.95]"
                   priority
                 />
@@ -146,17 +146,17 @@ export default function AboutPage() {
                 {/* Floating badge — top-left */}
                 <div className="absolute -top-2 -left-4 bg-white border border-neutral-200 shadow-lg px-3 py-2 text-center min-w-[80px]">
                   <div className="text-xl font-bold text-neutral-900 leading-none">
-                    <CountUp target={21} suffix="" />
+                    4.7★
                   </div>
-                  <div className="text-[9px] uppercase tracking-widest text-neutral-500 mt-0.5 font-medium">Ans (depuis 2005)</div>
+                  <div className="text-[9px] uppercase tracking-widest text-neutral-500 mt-0.5 font-medium">Note Google</div>
                 </div>
 
                 {/* Floating badge — bottom-right */}
                 <div className="absolute -bottom-2 -right-2 bg-white border border-neutral-200 shadow-lg px-3 py-2 text-center min-w-[90px]">
                   <div className="text-xl font-bold text-neutral-900 leading-none">
-                    <CountUp target={12} suffix="" />
+                    <CountUp target={86} suffix="" />
                   </div>
-                  <div className="text-[9px] uppercase tracking-widest text-neutral-500 mt-0.5 font-medium">Avis Google 5★</div>
+                  <div className="text-[9px] uppercase tracking-widest text-neutral-500 mt-0.5 font-medium">Avis Google</div>
                 </div>
               </div>
             </LuxuryReveal>
@@ -171,10 +171,10 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
           <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-neutral-100">
             {[
-              { n: 21, s: '', label: "Années d'expérience (depuis 2005)" },
+              { n: 64, s: 'K+', label: 'Abonnés Instagram' },
               { n: 69, s: '', label: 'Wilayas livrées' },
               { n: 500, s: '+', label: 'Projets sur-mesure' },
-              { n: 12, s: '', label: 'Avis Google 5 étoiles' },
+              { n: 86, s: '', label: 'Avis Google (4.7★)' },
             ].map((stat, i) => (
               <LuxuryReveal key={i} delay={i * 80}>
                 <div className="py-7 px-4 sm:px-8 text-center">
@@ -280,7 +280,7 @@ export default function AboutPage() {
             <div className="relative group overflow-hidden aspect-[4/3] shadow-xl bg-neutral-100">
               <Image
                 src={siteConfig.about_image || '/images/locationim.jpg'}
-                alt="Showroom M&F Meubles — Kouba"
+                alt="Showroom Le Bardo Home — Sidi M'Hamed"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover transition-transform duration-700 group-hover:scale-[1.04]"
@@ -288,7 +288,7 @@ export default function AboutPage() {
               {/* caption overlay */}
               <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/50 to-transparent px-6 py-5">
                 <span className="text-white text-xs font-medium tracking-wide">
-                  Showroom M&amp;F Meubles · Kouba, Alger
+                  Showroom Le Bardo Home · Sidi M&apos;Hamed, Alger
                 </span>
               </div>
             </div>
@@ -305,7 +305,7 @@ export default function AboutPage() {
               </h2>
               <p className="text-neutral-600 text-sm leading-relaxed">
                 {siteConfig.about_histoire ||
-                  "Fondée avec la vision d'offrir un mobilier d'excellence en Algérie, M&F Meubles s'impose comme une référence incontournable."}
+                  "Fondée avec la vision d'offrir un mobilier d'excellence en Algérie, Le Bardo Home s'impose comme une référence incontournable."}
               </p>
               <p className="text-neutral-500 text-sm leading-relaxed">
                 {siteConfig.about_histoire_2 ||

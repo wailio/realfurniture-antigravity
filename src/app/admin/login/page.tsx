@@ -358,7 +358,7 @@ export default function AdminLoginPage() {
               transition: 'color 0.3s ease',
             }}
           >
-            Espace sécurisé M&amp;F Meubles • Kouba
+            Espace sécurisé Le Bardo Home • Sidi M&apos;Hamed
           </p>
         </div>
       </div>

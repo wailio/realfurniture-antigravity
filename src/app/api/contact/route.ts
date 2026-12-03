@@ -102,7 +102,7 @@ export async function POST(request: NextRequest) {
             phone: safePhone,
             subject: safeSubject,
             message: safeMessage,
-            source: "M&F Meubles Website",
+            source: "Le Bardo Home Website",
             timestamp: new Date().toISOString(),
           }),
         });

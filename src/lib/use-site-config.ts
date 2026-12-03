@@ -17,7 +17,8 @@ export function useSiteConfig(): SiteConfig {
     // 1. Instant local storage cache if available
     try {
       localStorage.removeItem('chateau_site_config') // Clear legacy rental cache
-      const cached = localStorage.getItem('mf_site_config')
+      localStorage.removeItem('mf_site_config') // Clear legacy M&F Meubles cache
+      const cached = localStorage.getItem('lebardohome_site_config')
       if (cached) {
         const parsed = JSON.parse(cached)
         parsed.maps_embed_url = getSafeMapEmbedUrl(parsed.maps_embed_url)
@@ -34,7 +35,7 @@ export function useSiteConfig(): SiteConfig {
           merged.maps_embed_url = getSafeMapEmbedUrl(merged.maps_embed_url)
           setConfig(merged)
           try {
-            localStorage.setItem('mf_site_config', JSON.stringify(merged))
+            localStorage.setItem('lebardohome_site_config', JSON.stringify(merged))
           } catch {}
         }
       })

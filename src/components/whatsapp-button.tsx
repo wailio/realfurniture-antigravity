@@ -2,13 +2,15 @@
 
 import React from 'react';
 import { usePathname } from 'next/navigation';
+import { useSiteConfig } from '@/lib/use-site-config';
 
 export function WhatsAppButton() {
   const pathname = usePathname();
+  const siteConfig = useSiteConfig();
   if (pathname?.startsWith('/admin')) return null;
 
-  const phoneNumber = '213797593079';
-  const defaultMessage = "Bonjour M&F Meubles, je souhaite me renseigner sur vos collections.";
+  const phoneNumber = (siteConfig.whatsapp || '213550858685').replace(/[^0-9]/g, '');
+  const defaultMessage = "Bonjour Le Bardo Home, je souhaite me renseigner sur vos collections.";
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(defaultMessage)}`;
 
   return (
@@ -32,7 +34,7 @@ export function WhatsAppButton() {
         href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Contacter M&F Meubles sur WhatsApp"
+        aria-label="Contacter Le Bardo Home sur WhatsApp"
         className="relative flex items-center justify-center w-13 h-13 md:w-14 md:h-14 rounded-full bg-[#25D366] text-white shadow-[0_8px_25px_rgba(37,211,102,0.45)] transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-110 group-hover:-translate-y-1 group-hover:shadow-[0_14px_35px_rgba(37,211,102,0.7)] group-active:scale-95 cursor-pointer"
       >
         {/* Soft Ambient Light Halo (Breathing effect matching screenshot) */}

@@ -631,7 +631,7 @@ export default function ColdLeadsPage() {
               )
 
               const waText = encodeURIComponent(
-                `Bonjour ${lead.customer_name} ! Nous avons bien reçu votre demande sur M&F Meubles pour : ${lead.furniture_title} (Budget estimé : ${lead.formatted_budget}). Êtes-vous disponible pour que notre architecte d'intérieur vous présente notre showroom ?`
+                `Bonjour ${lead.customer_name} ! Nous avons bien reçu votre demande sur Le Bardo Home pour : ${lead.furniture_title} (Budget estimé : ${lead.formatted_budget}). Êtes-vous disponible pour que notre architecte d'intérieur vous présente notre showroom ?`
               )
               const cleanPhone = lead.phone.replace(/[^0-9]/g, '')
               const waPhone = cleanPhone.startsWith('0')

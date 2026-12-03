@@ -15,12 +15,14 @@ import {
 } from 'lucide-react';
 import { Product, formatPrice } from '@/lib/products';
 import { LuxuryReveal } from '@/components/luxury-reveal';
+import { useSiteConfig } from '@/lib/use-site-config';
 
 interface ProductDetailShowcaseProps {
   product: Product;
 }
 
 export function ProductDetailShowcase({ product }: ProductDetailShowcaseProps) {
+  const siteConfig = useSiteConfig();
   const rawImages = product.images && product.images.length > 0 ? product.images : [product.image];
   // Ensure the product detail showcase always has multiple thumbnail views (4 gallery items) for smooth navigation & previews
   const images = rawImages.length >= 4 
@@ -91,9 +93,10 @@ export function ProductDetailShowcase({ product }: ProductDetailShowcaseProps) {
   ];
 
   const orderSubject = `Commande: ${product.name} (${selectedFinish})`;
-  const orderMessage = `Bonjour M&F Meubles, je souhaite commander : ${product.name}\n- Finition : ${selectedFinish}\n- Quantité : ${quantity}\n- Prix : ${formatPrice(product.price * quantity)}`;
+  const orderMessage = `Bonjour Le Bardo Home, je souhaite commander : ${product.name}\n- Finition : ${selectedFinish}\n- Quantité : ${quantity}\n- Prix : ${formatPrice(product.price * quantity)}`;
   const contactUrl = `/contact?product=${encodeURIComponent(product.name)}&image=${encodeURIComponent(product.image)}&id=${encodeURIComponent(String(product.id))}&subject=${encodeURIComponent(orderSubject)}&message=${encodeURIComponent(orderMessage)}#contact-form`;
-  const whatsappUrl = `https://wa.me/213561719100?text=${encodeURIComponent(orderMessage)}`;
+  const waPhone = (siteConfig.whatsapp || '213550858685').replace(/[^0-9]/g, '');
+  const whatsappUrl = `https://wa.me/${waPhone}?text=${encodeURIComponent(orderMessage)}`;
 
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 mb-12 md:mb-16 items-start font-sans">
@@ -183,7 +186,7 @@ export function ProductDetailShowcase({ product }: ProductDetailShowcaseProps) {
         <LuxuryReveal delay={0}>
           <div>
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-neutral-100 text-[11px] font-semibold text-neutral-700 uppercase tracking-wider mb-3">
-              <span>{product.brand || "M&F Meubles"}</span>
+              <span>{product.brand || "Le Bardo Home"}</span>
               <span>·</span>
               <span className="text-emerald-700">En stock prêt à livrer</span>
             </div>

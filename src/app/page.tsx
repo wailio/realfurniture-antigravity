@@ -40,11 +40,11 @@ export default function HomePage() {
 
   // 5 Showroom Showcase Background Images — starting strictly with '1bg-b' (hero-1.jpg)
   const heroImages = [
-    { src: '/hero/hero-1.jpg', alt: "M&F Meubles — Salon d'angle modulable de prestige", label: "Salon Modulable" },
-    { src: '/hero/hero-2.jpg', alt: "M&F Meubles — Canapés Chesterfield et marbre d'exception", label: "Chesterfield Luxe" },
-    { src: '/hero/hero-3.jpg', alt: "M&F Meubles — Table à manger et finitions or", label: "Salle à Manger" },
-    { src: '/hero/hero-4.jpg', alt: "M&F Meubles — Espace salle à manger contemporain avec miroir", label: "Espace Réception" },
-    { src: '/hero/hero-5.jpg', alt: "M&F Meubles — Séjour complet et meuble TV haut de gamme", label: "Salon Séjour" },
+    { src: '/hero/hero-1.jpg', alt: "Le Bardo Home — Salon d'angle modulable de prestige", label: "Salon Modulable" },
+    { src: '/hero/hero-2.jpg', alt: "Le Bardo Home — Canapés Chesterfield et marbre d'exception", label: "Chesterfield Luxe" },
+    { src: '/hero/hero-3.jpg', alt: "Le Bardo Home — Table à manger et finitions or", label: "Salle à Manger" },
+    { src: '/hero/hero-4.jpg', alt: "Le Bardo Home — Espace salle à manger contemporain avec miroir", label: "Espace Réception" },
+    { src: '/hero/hero-5.jpg', alt: "Le Bardo Home — Séjour complet et meuble TV haut de gamme", label: "Salon Séjour" },
   ];
 
   const [activeHeroIndex, setActiveHeroIndex] = React.useState(0);
@@ -160,7 +160,7 @@ export default function HomePage() {
                     Meilleur magasin de Meubles,
                   </span>
                   <span className="font-sans font-black text-white block tracking-tight drop-shadow-lg text-4xl sm:text-5xl md:text-[48px] lg:text-[52px] xl:text-[58px]">
-                    à Kouba, Alger
+                    à Sidi M&apos;Hamed, Alger
                   </span>
                 </h1>
               </div>
@@ -168,7 +168,7 @@ export default function HomePage() {
               {/* Useful Subtitle (Max 3 lines, comfortable reading size) */}
               <div className="mb-5 max-w-xl">
                 <p className="text-[13.5px] sm:text-[14.5px] md:text-[15px] text-white/80 leading-relaxed font-light drop-shadow-sm line-clamp-3">
-                  Canapés d&apos;exception, salons modulaires et mobilier sur-mesure confectionnés dans nos ateliers et showroom à Kouba (Alger) avec des finitions haut de gamme pour sublimer votre intérieur.
+                  Canapés d&apos;exception, chambres à coucher, armoires et mobilier sur-mesure façonnés pour sublimer votre intérieur au cœur de Sidi M&apos;Hamed (Alger).
                 </p>
               </div>
 
@@ -192,20 +192,20 @@ export default function HomePage() {
               {/* Stats Row with delicate vertical dividers & Slideshow indicators */}
               <div className="flex flex-wrap items-center gap-6 sm:gap-8 pt-4 border-t border-white/12 text-white/90">
                 <a
-                  href="https://maps.app.goo.gl/PgX4a88fpg7dPQkFA"
+                  href="https://maps.app.goo.gl/ChNr7a8y8A5ytSfe7"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group flex flex-col cursor-pointer"
                 >
                   <div className="flex items-center gap-1.5">
-                    <span className="font-bold text-base sm:text-lg text-white group-hover:text-amber-300 transition-colors">5.0</span>
+                    <span className="font-bold text-base sm:text-lg text-white group-hover:text-amber-300 transition-colors">4.7</span>
                     <div className="flex text-amber-400">
                       {[...Array(5)].map((_, i) => (
                         <Star key={i} className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
                       ))}
                     </div>
                   </div>
-                  <span className="text-[10px] sm:text-[10.5px] text-white/65 tracking-wider mt-0.5">Avis vérifiés Google Maps</span>
+                  <span className="text-[10px] sm:text-[10.5px] text-white/65 tracking-wider mt-0.5">86 avis vérifiés Google Maps</span>
                 </a>
 
                 <div className="h-7 w-px bg-white/15" />
@@ -299,7 +299,7 @@ export default function HomePage() {
                   <span className="w-1 h-1 rounded-full bg-neutral-600 inline-block" />
                   <span>Ateliers d&apos;artisanat · Confection sur-mesure</span>
                   <span className="w-1 h-1 rounded-full bg-neutral-600 inline-block" />
-                  <span className="text-white font-semibold">Showroom à Kouba · Alger</span>
+                  <span className="text-white font-semibold">Showroom à Sidi M&apos;Hamed · Alger</span>
                   <span className="w-1 h-1 rounded-full bg-neutral-600 inline-block" />
                 </span>
               ))}
@@ -348,7 +348,7 @@ export default function HomePage() {
                   <span className="w-1 h-1 rounded-full bg-neutral-600 inline-block" />
                   <span>Livraison &amp; montage</span>
                   <span className="w-1 h-1 rounded-full bg-neutral-600 inline-block" />
-                  <span className="text-white font-semibold">Showroom Kouba</span>
+                  <span className="text-white font-semibold">Showroom Sidi M&apos;Hamed</span>
                   <span className="w-1 h-1 rounded-full bg-neutral-600 inline-block" />
                 </span>
               ))}

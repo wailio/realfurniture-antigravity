@@ -16,111 +16,57 @@ export interface GoogleReviewItem {
 
 export const REVIEWS_LIVORA_DATA: GoogleReviewItem[] = [
   {
-    name: 'Amina Mina',
-    role: 'Avis vérifié Google Maps',
-    avatarLetter: 'A',
-    avatarBg: '#0b5c92',
-    rating: 5,
-    text: "Merci énormément M&F Meuble j'ai bien reçu ma commande et je suis très satisfait merci pour le sérieux et le professionnalisme et bonne continuation🙏",
-    timeAgo: 'Avis vérifié'
-  },
-  {
-    name: 'Me Khalida Mehannek',
-    role: 'Avis vérifié Google Maps',
-    avatarLetter: 'K',
-    avatarBg: '#2e6930',
-    rating: 5,
-    text: "Achat Fluide, Parfait de bout en bout ! Service commercial attentif, réactif et sérieux. Livreurs également très pro, ponctuelle et sympathique. Je recommande sans hésiter ⭐️⭐️⭐️⭐️⭐️",
-    timeAgo: 'Avis vérifié'
-  },
-  {
-    name: 'Nihel Rh',
-    role: 'Avis vérifié Google Maps',
-    avatarLetter: 'N',
-    avatarBg: '#8f7137',
-    rating: 5,
-    text: "Très bonne adresse. Des meubles magnifiques avec une qualité irréprochable. Service rapide et une équipe très professionnelle. Bonne continuation.",
-    timeAgo: 'Avis vérifié'
-  },
-  {
-    name: 'Salim Mahdi',
+    name: 'Sonia Rouane',
     role: 'Avis vérifié Google Maps',
     avatarLetter: 'S',
-    avatarBg: '#4a5d4e',
+    avatarBg: '#0b5c92',
     rating: 5,
-    text: "Très bien, accueil chaleureux et mobilier de haute qualité.",
+    text: "J’ai commandé deux tables de nuit ainsi qu’une commode et je suis pleinement satisfaite de mon expérience. Le travail est soigné, la qualité est au rendez-vous et le rapport qualité-prix est excellent. Un grand merci pour votre sérieux, votre professionnalisme et la qualité de votre travail. Je recommande vivement !",
     timeAgo: 'Avis vérifié'
   },
   {
-    name: 'Intissar Lazoughli',
+    name: 'Wahiba Amied',
     role: 'Avis vérifié Google Maps',
-    avatarLetter: 'I',
-    avatarBg: '#c2410c',
+    avatarLetter: 'W',
+    avatarBg: '#2e6930',
     rating: 5,
-    text: "Haut standing, un service irréprochable et un accueil très chaleureux au showroom.",
+    text: "J’ai commandé mon lit et des tables de chevet chez Le Bardo Home et je suis pleinement satisfaite de mon expérience, du début à la fin ! La dame a été à l’écoute et de très bon conseil pour m’aider à faire le bon choix. De la prise de commande jusqu’à la livraison, tout s’est déroulé parfaitement.",
     timeAgo: 'Avis vérifié'
   },
   {
-    name: 'Lilya Boukhatem',
+    name: 'Sihem Bella',
+    role: 'Avis vérifié Google Maps',
+    avatarLetter: 'S',
+    avatarBg: '#8f7137',
+    rating: 5,
+    text: "Je vous remercie infiniment pour votre service. La qualité du meuble est extrêmement magnifique, je recommande votre magasin les yeux fermés.",
+    timeAgo: 'Avis vérifié'
+  },
+  {
+    name: 'Client vérifié · Alger',
     role: 'Avis vérifié Google Maps',
     avatarLetter: 'L',
-    avatarBg: '#6b21a8',
+    avatarBg: '#4a5d4e',
     rating: 5,
-    text: "Maman et toute la famille vous remercient pour la qualité remarquable et le sérieux de votre travail.",
+    text: "Très belle expérience chez Le Bardo Home à Sidi M'Hamed. Chambres à coucher, armoires et finitions d'une qualité remarquable.",
     timeAgo: 'Avis vérifié'
   },
   {
-    name: 'Boudaoud Fairouz',
+    name: 'Client vérifié · Sidi M\'Hamed',
     role: 'Avis vérifié Google Maps',
     avatarLetter: 'B',
-    avatarBg: '#0b5c92',
+    avatarBg: '#c2410c',
     rating: 5,
-    text: "Une expérience parfaite avec M&F Meubles. Qualité exceptionnelle, livraison soignée et écoute irréprochable.",
+    text: "Travail impeccable, accueil chaleureux et respect des délais. Une adresse de confiance pour l'aménagement intérieur.",
     timeAgo: 'Avis vérifié'
   },
   {
-    name: 'Mossad kara',
+    name: 'Client vérifié · Alger Centre',
     role: 'Avis vérifié Google Maps',
-    avatarLetter: 'M',
-    avatarBg: '#b91c1c',
+    avatarLetter: 'A',
+    avatarBg: '#6b21a8',
     rating: 5,
-    text: "Excellente qualité de conception et des conseils d'experts pour agencer notre salon. Très satisfaits.",
-    timeAgo: 'Avis vérifié'
-  },
-  {
-    name: 'Faycal Mahdi',
-    role: 'Avis vérifié Google Maps',
-    avatarLetter: 'F',
-    avatarBg: '#475569',
-    rating: 5,
-    text: "Mobilier haut de gamme avec des finitions impeccables et un grand respect des délais de livraison.",
-    timeAgo: 'Avis vérifié'
-  },
-  {
-    name: 'ferhati fadi',
-    role: 'Avis vérifié Google Maps',
-    avatarLetter: 'F',
-    avatarBg: '#1e3a8a',
-    rating: 5,
-    text: "Une référence incontournable pour le mobilier à Alger. Service professionnel et produits d'une solidité exemplaire.",
-    timeAgo: 'Avis vérifié'
-  },
-  {
-    name: 'Slimane Bakelli',
-    role: 'Avis vérifié Google Maps',
-    avatarLetter: 'S',
-    avatarBg: '#2e6930',
-    rating: 5,
-    text: "Très satisfait de notre salon sur-mesure. Travail soigné et très bon rapport qualité/prix.",
-    timeAgo: 'Avis vérifié'
-  },
-  {
-    name: 'Hicham Daoudi',
-    role: 'Avis vérifié Google Maps',
-    avatarLetter: 'H',
-    avatarBg: '#8f7137',
-    rating: 5,
-    text: "Superbe showroom à Kouba et accueil formidable. Finitions et boiseries de premier ordre.",
+    text: "Très satisfait de la qualité du mobilier et du sérieux de l'équipe de livraison et de montage.",
     timeAgo: 'Avis vérifié'
   },
 ];
@@ -257,7 +203,7 @@ export function ReviewsSection() {
               >
                 <img
                   src="/reviews-chair-lamp-transparent.png"
-                  alt="Mobilier d'exception M&F Meubles"
+                  alt="Mobilier d'exception Le Bardo Home"
                   className="w-full max-w-[530px] h-auto object-contain pointer-events-none"
                   style={{
                     mixBlendMode: 'multiply',
@@ -277,7 +223,7 @@ export function ReviewsSection() {
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-neutral-100 border border-neutral-200/80 w-fit mb-5 shadow-sm pointer-events-none">
                 <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
                 <span className="text-[11px] font-semibold tracking-wider text-neutral-800 uppercase">
-                  Avis Clients Vérifiés · 5.0 / 5 (12 avis Google)
+                  Avis Clients Vérifiés · 4.7 / 5 (86 avis Google)
                 </span>
               </div>
 
@@ -439,12 +385,12 @@ export function ReviewsSection() {
 
           <div className="text-center mt-6">
             <a
-              href="https://maps.app.goo.gl/PgX4a88fpg7dPQkFA"
+              href="https://maps.app.goo.gl/ChNr7a8y8A5ytSfe7"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 text-xs font-medium text-neutral-900 underline hover:text-neutral-600"
             >
-              <span>Voir les 12 avis vérifiés 5 étoiles sur Google Maps</span>
+              <span>Voir les 86 avis vérifiés (4.7★) sur Google Maps</span>
             </a>
           </div>
         </div>

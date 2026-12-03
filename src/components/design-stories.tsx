@@ -25,26 +25,26 @@ const stories: StoryItem[] = [
   {
     id: 'facebook',
     name: 'Facebook',
-    handle: '@mfmeubles',
+    handle: 'facebook.com',
     video: '/videos/fb-vd.mp4',
     icon: Facebook,
-    link: 'https://www.facebook.com/profile.php?id=100063579698712&locale=fr_FR',
+    link: 'https://www.facebook.com',
   },
   {
     id: 'tiktok',
     name: 'TikTok',
-    handle: '@mfmeubleskouba',
+    handle: 'tiktok.com',
     video: '/videos/tktk-vd.mp4',
     icon: TikTokIcon,
-    link: 'https://www.tiktok.com/@mfmeubleskouba',
+    link: 'https://www.tiktok.com',
   },
   {
     id: 'instagram',
     name: 'Instagram',
-    handle: '@mfmeubles',
+    handle: '@lebardohome',
     video: '/videos/insta-vd.mp4',
     icon: Instagram,
-    link: 'https://www.instagram.com/mfmeubles/',
+    link: 'https://www.instagram.com/lebardohome/',
   },
 ];
 

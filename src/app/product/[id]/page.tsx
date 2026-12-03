@@ -66,7 +66,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
             image: imgs[0],
             images: imgs,
             category: category,
-            brand: "M&F Meubles",
+            brand: "Le Bardo Home",
           };
         }
       }

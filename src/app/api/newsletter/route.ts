@@ -55,7 +55,7 @@ export async function POST(request: NextRequest) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           email,
-          source: "M&F Meubles Website",
+          source: "Le Bardo Home Website",
           timestamp: new Date().toISOString(),
         }),
       });

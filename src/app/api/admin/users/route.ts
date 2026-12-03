@@ -17,10 +17,10 @@ const MAX_CUSTOM_USERS = 20
 const BUILTIN_ADMIN = {
   id: 'builtin-admin',
   username: 'toweradmin',
-  displayName: 'Tower Admin (Principal)',
+  displayName: 'Admin Principal (Le Bardo Home)',
   role: 'admin' as const,
-  email: 'admin@chateauart.dz',
-  phone: '0561 71 91 00',
+  email: 'contact@lebardohome.dz',
+  phone: '0550 85 86 85',
   createdAt: '2024-01-01T00:00:00Z',
   status: 'active' as const,
   permissions: ['products', 'orders', 'sales', 'website-info'],

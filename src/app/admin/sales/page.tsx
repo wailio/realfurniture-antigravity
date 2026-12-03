@@ -65,7 +65,7 @@ function getWhatsAppUrl(phone: string, name: string, product?: string) {
     clean = '213' + clean
   }
   const text = encodeURIComponent(
-    `Bonjour ${name || 'cher client'},\n\nNous faisons suite à votre sélection sur M&F Meubles${product ? ` concernant le ${product}` : ''}.\n\nPouvons-nous vous assister pour finaliser votre commande et planifier la livraison ?`
+    `Bonjour ${name || 'cher client'},\n\nNous faisons suite à votre sélection sur Le Bardo Home${product ? ` concernant le ${product}` : ''}.\n\nPouvons-nous vous assister pour finaliser votre commande et planifier la livraison ?`
   )
   return `https://wa.me/${clean}?text=${text}`
 }
