@@ -201,10 +201,10 @@ export default function AdminSidebar() {
         <Link href="/admin/dashboard" className="flex items-center gap-2">
           <Image
             src={isDark ? '/taskbarlogo-white.png' : '/taskbarlogo.png'}
-            alt="M&F Meubles"
-            width={130}
-            height={30}
-            className="h-7 w-auto object-contain"
+            alt="Le Bardo Home"
+            width={140}
+            height={36}
+            className="h-8 w-auto object-contain"
             priority
           />
         </Link>
@@ -257,10 +257,10 @@ export default function AdminSidebar() {
           <Link href="/admin/dashboard" onClick={() => setMobileOpen(false)} className="flex items-center">
             <Image
               src={isDark ? '/taskbarlogo-white.png' : '/taskbarlogo.png'}
-              alt="M&F Meubles"
-              width={130}
-              height={30}
-              className="h-7 w-auto object-contain"
+              alt="Le Bardo Home"
+              width={140}
+              height={36}
+              className="h-8 w-auto object-contain"
             />
           </Link>
           <button
@@ -450,10 +450,10 @@ export default function AdminSidebar() {
               <Link href="/admin/dashboard" className="flex items-center">
                 <Image
                   src={isDark ? '/taskbarlogo-white.png' : '/taskbarlogo.png'}
-                  alt="M&F Meubles"
-                  width={130}
-                  height={30}
-                  className="h-7 w-auto object-contain cursor-pointer"
+                  alt="Le Bardo Home"
+                  width={140}
+                  height={36}
+                  className="h-8 w-auto object-contain cursor-pointer"
                   priority
                 />
               </Link>

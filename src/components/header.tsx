@@ -90,7 +90,7 @@ export function Header({ theme = 'overlay', sticky = false }: HeaderProps) {
         <Link href="/" className="group flex items-center shrink-0 focus-visible:outline-none">
           <img
             src={isDark ? '/taskbarlogo-white.png' : '/taskbarlogo.png'}
-            alt="M&F Meubles"
+            alt="Le Bardo Home"
             className="h-8 sm:h-9 md:h-10 w-auto object-contain transition-transform duration-300 group-hover:scale-105 drop-shadow-xs"
           />
         </Link>

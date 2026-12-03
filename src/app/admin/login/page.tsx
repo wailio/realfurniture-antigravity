@@ -162,10 +162,10 @@ export default function AdminLoginPage() {
           <div className="mb-6 flex items-center justify-center">
             <Image
               src="/taskbarlogo.png"
-              alt="M&F Meubles"
+              alt="Le Bardo Home"
               width={160}
-              height={36}
-              className="h-9 w-auto object-contain"
+              height={41}
+              className="h-10 w-auto object-contain"
               priority
             />
           </div>
