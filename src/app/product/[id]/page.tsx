@@ -36,18 +36,18 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
           const category = item.category || 'sofas';
           const defaultImg =
             category === 'salle-a-manger'
-              ? '/products/salle/sallesmanger.jpg'
+              ? '/products/coiffeuses/cof.jpg'
               : category === 'chambres'
-              ? '/products/chambre/chmbr.jpg'
+              ? '/products/chambre/sleep.jpg'
               : category === 'armoire'
-              ? '/products/armoire/armo.jpg'
+              ? '/products/armoire/armr.jpg'
               : category === 'accessories'
-              ? '/products/accessoire/other.jpg'
-              : '/products/salon/couch.jpg';
+              ? '/products/commode/com.jpg'
+              : '/products/fauteuils/chair.jpg';
 
           const rawImgs =
             item.images && item.images.length > 0 ? item.images : [defaultImg];
-          const oldPattern = /\/(aa|bb|cc|dd|ee|ff|gg|hh|ii|11|22|33|44|55|66|77|88|99|ar1|ar2|ar3|acc1|acc2|-[1-9]|-[1-9][0-9])\.jpg$/i;
+          const oldPattern = /\/(aa|bb|cc|dd|ee|ff|gg|hh|ii|11|22|33|44|55|66|77|88|99|ar1|ar2|ar3|acc1|acc2|couch|sallesmanger|sallesmanger-harmonie|chmbr|armo|other|-[1-9]|-[1-9][0-9])\.jpg$/i;
           const sanitizedImgs = rawImgs.map((img: string) => (!img || oldPattern.test(img)) ? defaultImg : img);
           const imgs = sanitizedImgs.length >= 4 
             ? sanitizedImgs 
@@ -189,11 +189,11 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
           <div className="flex flex-wrap gap-2.5 justify-center">
             {[
               { label: 'Tous les Meubles', href: '/all-products' },
-              { label: 'Salons & Canapés', href: '/all-products?category=sofas' },
-              { label: 'Salles à Manger', href: '/all-products?category=salle-a-manger' },
+              { label: 'Fauteuils & Chaises', href: '/all-products?category=sofas' },
+              { label: 'Bureaux & Coiffeuses', href: '/all-products?category=salle-a-manger' },
               { label: 'Chambres & Suites', href: '/all-products?category=chambres' },
               { label: 'Armoires & Dressings', href: '/all-products?category=armoire' },
-              { label: 'Tables & Déco', href: '/all-products?category=accessories' },
+              { label: 'Commode', href: '/all-products?category=accessories' },
             ].map((cat) => (
               <Link 
                 key={cat.label} 

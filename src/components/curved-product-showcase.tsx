@@ -11,19 +11,19 @@ interface CategorySlot {
 }
 
 const CATEGORY_SLOTS: CategorySlot[] = [
-  { slug: 'salle-a-manger', categoryLabel: 'SALLE À MANGER' },
-  { slug: 'sofas', categoryLabel: 'SALON & CANAPÉ' },
-  { slug: 'chambres', categoryLabel: 'CHAMBRE' },
-  { slug: 'armoire', categoryLabel: 'ARMOIRE' },
-  { slug: 'accessories', categoryLabel: 'ACCESSOIRES' },
+  { slug: 'salle-a-manger', categoryLabel: 'BUREAUX & COIFFEUSES' },
+  { slug: 'sofas', categoryLabel: 'FAUTEUILS & CHAISES' },
+  { slug: 'chambres', categoryLabel: 'CHAMBRES & SUITES' },
+  { slug: 'armoire', categoryLabel: 'ARMOIRES & DRESSINGS' },
+  { slug: 'accessories', categoryLabel: 'COMMODE' },
 ];
 
 const SHOWCASE_CATEGORY_IMAGES: Record<string, string> = {
-  'salle-a-manger': '/products/salle/sallesmanger-harmonie.jpg',
-  'sofas': '/products/salon/couch.jpg',
-  'chambres': '/products/chambre/chmbr.jpg',
-  'armoire': '/products/armoire/armo.jpg',
-  'accessories': '/products/accessoire/other.jpg',
+  'salle-a-manger': '/products/coiffeuses/cof.jpg',
+  'sofas': '/products/fauteuils/chair.jpg',
+  'chambres': '/products/chambre/sleep.jpg',
+  'armoire': '/products/armoire/armr.jpg',
+  'accessories': '/products/commode/com.jpg',
 };
 
 export function CurvedProductShowcase() {
@@ -464,7 +464,7 @@ export function CurvedProductShowcase() {
                 <div className="absolute bottom-0 left-0 right-0 p-5 z-20 flex items-end justify-between">
                   <div className="min-w-0 pr-2">
                     <p className="font-sans text-xs font-bold text-white uppercase tracking-wider truncate mb-1">
-                      THE &quot;{product.name.replace(/^(Salon|Chambre|Salle à manger|Armoire|Meuble TV|Fauteuil|Suite Lit)\s*/i, '')}&quot;
+                      THE &quot;{product.name.replace(/^(Fauteuil|Chaise|Chambre|Coiffeuse|Bureau|Armoire|Dressing|Commode|Suite)\s*/i, '')}&quot;
                     </p>
                     <div className="flex items-center gap-1.5 font-sans">
                       <span className="text-xs font-bold text-white">

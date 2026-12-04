@@ -10,9 +10,11 @@ import { products } from "@/lib/products";
 import { ArrowRight } from "lucide-react";
 
 const ROOM_CATEGORIES = [
-  { slug: "salle-a-manger", label: "Salle à Manger", description: "Des ensembles raffinés pour des repas inoubliables avec ceux que vous aimez." },
-  { slug: "chambres", label: "Chambres à Coucher", description: "Des chambres élégantes pensées pour votre sérénité et votre confort." },
-  { slug: "sofas", label: "Salons & Canapés", description: "Des canapés et salons modulables pour des espaces de vie chaleureux." },
+  { slug: "salle-a-manger", label: "Bureaux & Coiffeuses", description: "Des coiffeuses lumineuses et bureaux raffinés pensés pour votre quotidien." },
+  { slug: "chambres", label: "Chambres & Suites", description: "Des chambres élégantes pensées pour votre sérénité et votre confort." },
+  { slug: "sofas", label: "Fauteuils & Chaises", description: "Des fauteuils sculpturaux et assises enveloppantes pour vos espaces de vie." },
+  { slug: "armoire", label: "Armoires & Dressings", description: "Des armoires spacieuses et finitions soignées pour un rangement d'exception." },
+  { slug: "accessories", label: "Commode", description: "Des commodes à tiroirs spacieux alliant élégance et praticité." },
 ];
 
 export default function RoomsPage() {

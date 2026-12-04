@@ -21,18 +21,18 @@ export interface ColdLeadRecord {
 
 function parseFurnitureType(notes: string): { type: string; title: string } {
   const lower = (notes || '').toLowerCase()
-  if (lower.includes('salle') || lower.includes('manger')) {
-    return { type: 'salle-a-manger', title: 'Salles à Manger' }
-  } else if (lower.includes('chambre')) {
-    return { type: 'chambre', title: 'Chambres à Coucher' }
+  if (lower.includes('bureau') || lower.includes('coiffeuse') || lower.includes('salle') || lower.includes('manger')) {
+    return { type: 'salle-a-manger', title: 'Bureaux & Coiffeuses' }
+  } else if (lower.includes('chambre') || lower.includes('suite')) {
+    return { type: 'chambre', title: 'Chambres & Suites' }
   } else if (lower.includes('armoire') || lower.includes('dressing')) {
-    return { type: 'armoire', title: 'Dressings & Armoires' }
-  } else if (lower.includes('deco') || lower.includes('art')) {
-    return { type: 'deco', title: 'Décoration & Art' }
+    return { type: 'armoire', title: 'Armoires & Dressings' }
+  } else if (lower.includes('commode') || lower.includes('deco') || lower.includes('art')) {
+    return { type: 'deco', title: 'Commode' }
   } else if (lower.includes('complet') || lower.includes('aménagement')) {
     return { type: 'complet', title: 'Aménagement Complet' }
   }
-  return { type: 'salon', title: 'Salons & Canapés' }
+  return { type: 'salon', title: 'Fauteuils & Chaises' }
 }
 
 export async function GET(request: NextRequest) {
@@ -153,7 +153,7 @@ export async function POST(request: NextRequest) {
     const safeName = String(customer_name || 'Client').trim().slice(0, 100)
     const safePhone = String(phone).trim().slice(0, 40)
     const safeType = String(furniture_type || 'salon').trim().slice(0, 50)
-    const safeTitle = String(furniture_title || 'Salons & Canapés').trim().slice(0, 80)
+    const safeTitle = String(furniture_title || 'Fauteuils & Chaises').trim().slice(0, 80)
     const b = Number(budget) || 85000
     const safeFormattedBudget = formatted_budget || new Intl.NumberFormat('fr-DZ').format(b) + ' DA'
     const safeNotes = `[Cold Lead Widget] ${safeTitle} | Budget: ${safeFormattedBudget}`

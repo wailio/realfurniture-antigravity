@@ -10,24 +10,24 @@ import { Sparkles, ArrowRight } from "lucide-react";
 const inspirations = [
   {
     title: "Le Minimalisme Chaleureux",
-    description: "Des lignes épurées et des matériaux nobles pour un intérieur apaisant qui respire l'élégance naturelle au quotidien.",
-    image: "/products/chambre/chmbr.jpg",
+    description: "Des lignes épurées et des matériaux nobles pour un sanctuaire apaisant qui respire l'élégance naturelle au quotidien.",
+    image: "/products/chambre/sleep.jpg",
     link: "/all-products?category=chambres",
-    tag: "Chambres",
+    tag: "Chambres & Suites",
   },
   {
-    title: "L'Art du Salon Moderne",
-    description: "Canapés modulables et tables basses graphiques pour créer un espace de vie qui vous ressemble et invite à la détente.",
-    image: "/products/salon/couch.jpg",
+    title: "L'Art de l'Assise",
+    description: "Fauteuils bouclés et chaises sculpturales pour créer un coin lecture ou un espace de réception tout en douceur.",
+    image: "/products/fauteuils/chair.jpg",
     link: "/all-products?category=sofas",
-    tag: "Salons",
+    tag: "Fauteuils & Chaises",
   },
   {
-    title: "Recevoir avec Style",
-    description: "Salles à manger conçues pour des moments de partage inoubliables autour de belles tables et de pièces signature.",
-    image: "/products/salle/sallesmanger.jpg",
+    title: "Élégance & Préparation",
+    description: "Bureaux et coiffeuses aux miroirs dorés et tiroirs raffinés conçus pour sublimer chaque moment de votre journée.",
+    image: "/products/coiffeuses/cof.jpg",
     link: "/all-products?category=salle-a-manger",
-    tag: "Salle à Manger",
+    tag: "Bureaux & Coiffeuses",
   },
 ];
 

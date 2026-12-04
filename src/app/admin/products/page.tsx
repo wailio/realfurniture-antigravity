@@ -40,19 +40,19 @@ interface Product {
 
 const CATEGORIES = [
   { value: 'all', label: 'Tous' },
-  { value: 'sofas', label: 'Salons' },
-  { value: 'salle-a-manger', label: 'Salles à manger' },
-  { value: 'chambres', label: 'Chambres' },
-  { value: 'armoire', label: 'Armoires' },
-  { value: 'accessories', label: 'Accessoires' },
+  { value: 'sofas', label: 'Fauteuils & Chaises' },
+  { value: 'salle-a-manger', label: 'Bureaux & Coiffeuses' },
+  { value: 'chambres', label: 'Chambres & Suites' },
+  { value: 'armoire', label: 'Armoires & Dressings' },
+  { value: 'accessories', label: 'Commode' },
 ]
 
 const CATEGORY_ALIASES: Record<string, string[]> = {
-  'sofas': ['sofas', 'sofa', 'salons', 'salon', 'canapes', 'canape'],
-  'salle-a-manger': ['salle-a-manger', 'salle', 'salles', 'dining', 'table', 'tables'],
+  'sofas': ['sofas', 'sofa', 'fauteuils', 'fauteuil', 'chaises', 'chaise', 'salons', 'salon', 'canapes', 'canape'],
+  'salle-a-manger': ['salle-a-manger', 'bureaux', 'bureau', 'coiffeuses', 'coiffeuse', 'salle', 'salles', 'dining', 'table', 'tables'],
   'chambres': ['chambres', 'chambre', 'bedroom', 'lit', 'lits'],
   'armoire': ['armoire', 'armoires', 'dressing', 'wardrobe'],
-  'accessories': ['accessories', 'accessoire', 'accessoires', 'deco', 'decoration'],
+  'accessories': ['accessories', 'commode', 'commodes', 'accessoire', 'accessoires', 'deco', 'decoration'],
 }
 
 function matchCategory(productCat: string | undefined, filterVal: string): boolean {
@@ -73,38 +73,38 @@ function matchCategory(productCat: string | undefined, filterVal: string): boole
 // Authentic Le Bardo Home collection files for the horizontal stacked deck
 const COLLECTION_FILES = [
   {
-    name: 'Salons Modulables',
+    name: 'Fauteuils & Chaises',
     category: 'sofas',
-    tag: 'Salons',
-    image: '/products/salon/couch.jpg',
+    tag: 'Fauteuils & Chaises',
+    image: '/products/fauteuils/chair.jpg',
     angle: -5,
   },
   {
-    name: 'Salles à Manger',
+    name: 'Bureaux & Coiffeuses',
     category: 'salle-a-manger',
-    tag: 'Salles à manger',
-    image: '/products/salle/sallesmanger.jpg',
+    tag: 'Bureaux & Coiffeuses',
+    image: '/products/coiffeuses/cof.jpg',
     angle: -2,
   },
   {
-    name: 'Suites & Chambres',
+    name: 'Chambres & Suites',
     category: 'chambres',
-    tag: 'Chambres',
-    image: '/products/chambre/chmbr.jpg',
+    tag: 'Chambres & Suites',
+    image: '/products/chambre/sleep.jpg',
     angle: 0,
   },
   {
-    name: 'Dressings & Armoires',
+    name: 'Armoires & Dressings',
     category: 'armoire',
-    tag: 'Armoires',
-    image: '/products/armoire/armo.jpg',
+    tag: 'Armoires & Dressings',
+    image: '/products/armoire/armr.jpg',
     angle: 3,
   },
   {
-    name: 'Accessoires & Art',
+    name: 'Commodes',
     category: 'accessories',
-    tag: 'Accessoires',
-    image: '/products/accessoire/other.jpg',
+    tag: 'Commode',
+    image: '/products/commode/com.jpg',
     angle: 6,
   },
 ]

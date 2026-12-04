@@ -15,27 +15,27 @@ import {
 const FURNITURE_TYPES = [
   {
     id: 'salon',
-    title: 'Salons & Canapés',
+    title: 'Fauteuils & Chaises',
     iconImage: '/quote-icons/salon.png',
   },
   {
     id: 'salle-a-manger',
-    title: 'Salles à Manger',
+    title: 'Bureaux & Coiffeuses',
     iconImage: '/quote-icons/salle-a-manger.png',
   },
   {
     id: 'chambre',
-    title: 'Chambres à Coucher',
+    title: 'Chambres & Suites',
     iconImage: '/quote-icons/chambre.png',
   },
   {
     id: 'armoire',
-    title: 'Dressings & Armoires',
+    title: 'Armoires & Dressings',
     iconImage: '/quote-icons/armoire.png',
   },
   {
     id: 'deco',
-    title: 'Décoration & Art',
+    title: 'Commode',
     iconImage: '/quote-icons/deco.png',
   },
   {

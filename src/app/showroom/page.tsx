@@ -20,14 +20,14 @@ interface ShowroomPhoto {
 }
 
 const SHOWROOM_PHOTOS: ShowroomPhoto[] = [
-  { id:'1', title:'Salon Panoramique Crème & Or', category:'salons', categoryLabel:'Salons', image:'/products/salon/couch.jpg', description:'Composition modulable de prestige en velours structuré avec assise généreuse et finitions artisanales.', badge:'Espace Principal' },
-  { id:'2', title:'Canapé d\'Angle Majestueux', category:'salons', categoryLabel:'Salons', image:'/products/salon/couch.jpg', description:'Grand canapé d\'angle luxueux avec méridienne spacieuse, coussins assortis et table marbre.', badge:'Collection 2026' },
-  { id:'3', title:'Salle à Manger Céramique & Chaises Cuir', category:'salles', categoryLabel:'Salles à Manger', image:'/products/salle/sallesmanger.jpg', description:'Table en céramique aux lignes architecturales accompagnée de chaises tapissées grand confort.', badge:'Haute Ébénisterie' },
-  { id:'4', title:'Table Marbre & Buffet Élégance', category:'salles', categoryLabel:'Salles à Manger', image:'/products/salle/sallesmanger-harmonie.jpg', description:'Plateau en marbre veiné blanc et or, entouré de fauteuils bouclette tendance 2026.', badge:'Nouveauté' },
-  { id:'5', title:'Suite Parentale & Lit Capitonné ECLIPSE', category:'chambres', categoryLabel:'Chambres', image:'/products/chambre/chmbr.jpg', description:'Tête de lit monumentale avec banquette velours bleu, tables de chevet suspendues et literie grand confort.', badge:'Espace Sommeil' },
-  { id:'6', title:'Armoire Dressing Coulissante Atelier', category:'chambres', categoryLabel:'Chambres', image:'/products/armoire/armo.jpg', description:'Armoire spacieuse avec penderies doubles, tiroirs intégrés et portes coulissantes à fermeture douce.', badge:'Collection Premium' },
-  { id:'7', title:'Buffet & Miroir Sculpté Cannelé', category:'details', categoryLabel:'Détails & Matières', image:'/products/accessoire/other.jpg', description:'Meuble d\'appoint d\'une finesse incomparable avec miroir demi-lune et finitions cannelées tendance.', badge:'Conseil VIP' },
-  { id:'8', title:'Console & Lampe Laiton Prestige', category:'details', categoryLabel:'Détails & Matières', image:'/products/accessoire/other.jpg', description:'Le soin artisanal apporté aux finitions, veinages du bois, coutures sellier et poignées laitonnées.', badge:'Finitions' },
+  { id:'1', title:'Fauteuil Bouclé Nuage & Guéridon', category:'salons', categoryLabel:'Fauteuils & Chaises', image:'/products/fauteuils/chair.jpg', description:'Fauteuil enveloppant en tissu bouclé crème avec assise moelleuse et finitions artisanales.', badge:'Espace Principal' },
+  { id:'2', title:'Fauteuil Lounge Ivoire Royale', category:'salons', categoryLabel:'Fauteuils & Chaises', image:'/products/fauteuils/chair.jpg', description:'Assise sculpturale ultra confortable aux lignes arrondies et piètement soigné.', badge:'Collection 2026' },
+  { id:'3', title:'Coiffeuse Arches Dorées & Assise', category:'salles', categoryLabel:'Bureaux & Coiffeuses', image:'/products/coiffeuses/cof.jpg', description:'Coiffeuse élégante à 4 tiroirs avec boutons dorés et triptyque de miroirs cintrés.', badge:'Haute Ébénisterie' },
+  { id:'4', title:'Bureau Coiffeuse Ivoire Prestige', category:'salles', categoryLabel:'Bureaux & Coiffeuses', image:'/products/coiffeuses/cof.jpg', description:'Finitions laquées mates et fauteuil tapissé beige sable grand confort.', badge:'Nouveauté' },
+  { id:'5', title:'Suite Parentale & Lit Capitonné ECLIPSE', category:'chambres', categoryLabel:'Chambres & Suites', image:'/products/chambre/sleep.jpg', description:'Tête de lit capitonnée tout en douceur avec chevets et commode assortis.', badge:'Espace Sommeil' },
+  { id:'6', title:'Armoire 4 Portes Taupe Atelier', category:'chambres', categoryLabel:'Chambres & Suites', image:'/products/armoire/armr.jpg', description:'Armoire spacieuse à 4 portes battantes avec poignées dorées et rangements intégrés.', badge:'Collection Premium' },
+  { id:'7', title:'Armoire Dressing Poignées Laiton', category:'details', categoryLabel:'Armoires & Commodes', image:'/products/armoire/armr.jpg', description:'Grand dressing battant à moulures fines et quincaillerie haut de gamme.', badge:'Conseil VIP' },
+  { id:'8', title:'Commode 6 Tiroirs Sauge & Noyer', category:'details', categoryLabel:'Armoires & Commodes', image:'/products/commode/com.jpg', description:'Commode 6 tiroirs en laque sauge mate, poignées laiton et socle bois massif.', badge:'Finitions' },
 ];
 
 /* ═══════════════════════════════════════════════════════════════
@@ -229,14 +229,14 @@ function ScrollRevealImages() {
           >
             <div className="relative overflow-hidden shadow-2xl" style={{ aspectRatio: '4/5' }}>
               <Image
-                src="/products/salle/sallesmanger.jpg"
-                alt="Salle à manger"
+                src="/products/coiffeuses/cof.jpg"
+                alt="Bureaux & Coiffeuses"
                 fill
                 className="object-cover"
               />
               <div className="absolute bottom-0 left-0 right-0 p-3 bg-gradient-to-t from-black/50 to-transparent">
-                <p className="text-white text-[10px] font-semibold uppercase tracking-widest">Salle à Manger</p>
-                <p className="text-white/65 text-[9px] font-light">Table céramique & chaises cuir</p>
+                <p className="text-white text-[10px] font-semibold uppercase tracking-widest">Bureaux &amp; Coiffeuses</p>
+                <p className="text-white/65 text-[9px] font-light">Coiffeuses arches &amp; assises</p>
               </div>
             </div>
           </div>
@@ -258,14 +258,14 @@ function ScrollRevealImages() {
           >
             <div className="relative overflow-hidden shadow-2xl" style={{ aspectRatio: '3/4' }}>
               <Image
-                src="/products/chambre/chmbr.jpg"
-                alt="Suite parentale"
+                src="/products/chambre/sleep.jpg"
+                alt="Chambres & Suites"
                 fill
                 className="object-cover"
               />
               <div className="absolute bottom-0 left-0 right-0 p-3 bg-gradient-to-t from-black/50 to-transparent">
-                <p className="text-white text-[10px] font-semibold uppercase tracking-widest">Suite Parentale</p>
-                <p className="text-white/65 text-[9px] font-light">Lit capitonné & banquette velours</p>
+                <p className="text-white text-[10px] font-semibold uppercase tracking-widest">Chambres &amp; Suites</p>
+                <p className="text-white/65 text-[9px] font-light">Lit capitonné &amp; chevets</p>
               </div>
             </div>
           </div>
@@ -286,14 +286,14 @@ function ScrollRevealImages() {
           >
             <div className="relative overflow-hidden shadow-2xl" style={{ aspectRatio: '4/5' }}>
               <Image
-                src="/products/salon/couch.jpg"
-                alt="Salon prestige"
+                src="/products/fauteuils/chair.jpg"
+                alt="Fauteuils & Chaises"
                 fill
                 className="object-cover"
               />
               <div className="absolute bottom-0 left-0 right-0 p-3 bg-gradient-to-t from-black/50 to-transparent">
-                <p className="text-white text-[10px] font-semibold uppercase tracking-widest">Salon Prestige</p>
-                <p className="text-white/65 text-[9px] font-light">Canapé d&apos;angle & table marbre</p>
+                <p className="text-white text-[10px] font-semibold uppercase tracking-widest">Fauteuils &amp; Chaises</p>
+                <p className="text-white/65 text-[9px] font-light">Bouclé crème &amp; finitions nobles</p>
               </div>
             </div>
           </div>
@@ -386,7 +386,7 @@ export default function ShowroomPage() {
               </div>
               <div className="flex flex-wrap items-center gap-1.5">
                 {(['all','salons','salles','chambres','details'] as const).map((key, i) => {
-                  const labels = ['Tous les espaces','Salons','Salles à Manger','Chambres','Matières & Détails'];
+                  const labels = ['Tous les espaces','Fauteuils & Chaises','Bureaux & Coiffeuses','Chambres','Armoires & Commodes'];
                   return (
                     <button key={key} type="button" onClick={() => setActiveTab(key)}
                       className={`px-3.5 py-1.5 rounded-full text-xs font-medium transition-all ${activeTab===key?'bg-neutral-900 text-white shadow-xs':'bg-neutral-100 text-neutral-600 hover:bg-neutral-200'}`}>

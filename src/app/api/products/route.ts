@@ -5,18 +5,18 @@ import { getSupabaseConfig, supabaseHeaders } from "@/lib/supabase-config";
 export const runtime = 'edge';
 
 const CATEGORY_DEFAULT_IMAGE: Record<string, string> = {
-  'sofas': '/products/salon/couch.jpg',
-  'salle-a-manger': '/products/salle/sallesmanger.jpg',
-  'chambres': '/products/chambre/chmbr.jpg',
-  'armoire': '/products/armoire/armo.jpg',
-  'accessories': '/products/accessoire/other.jpg',
+  'sofas': '/products/fauteuils/chair.jpg',
+  'salle-a-manger': '/products/coiffeuses/cof.jpg',
+  'chambres': '/products/chambre/sleep.jpg',
+  'armoire': '/products/armoire/armr.jpg',
+  'accessories': '/products/commode/com.jpg',
 };
 
-const OLD_IMAGE_PATTERN = /\/(aa|bb|cc|dd|ee|ff|gg|hh|ii|11|22|33|44|55|66|77|88|99|ar1|ar2|ar3|acc1|acc2|-[1-9]|-[1-9][0-9])\.jpg$/i;
+const OLD_IMAGE_PATTERN = /\/(aa|bb|cc|dd|ee|ff|gg|hh|ii|11|22|33|44|55|66|77|88|99|ar1|ar2|ar3|acc1|acc2|couch|sallesmanger|sallesmanger-harmonie|chmbr|armo|other|-[1-9]|-[1-9][0-9])\.jpg$/i;
 
 function sanitizeProductImage(img: string, category: string): string {
   if (!img || typeof img !== 'string' || OLD_IMAGE_PATTERN.test(img)) {
-    return CATEGORY_DEFAULT_IMAGE[category] || '/products/salon/couch.jpg';
+    return CATEGORY_DEFAULT_IMAGE[category] || '/products/fauteuils/chair.jpg';
   }
   return img;
 }
@@ -30,7 +30,7 @@ function mapDbProduct(item: any): Product {
   }
 
   const category = item.category || 'sofas';
-  const defaultImg = CATEGORY_DEFAULT_IMAGE[category] || '/products/salon/couch.jpg';
+  const defaultImg = CATEGORY_DEFAULT_IMAGE[category] || '/products/fauteuils/chair.jpg';
 
   const rawImgs = Array.isArray(item.images) && item.images.length > 0 
     ? item.images 
@@ -119,7 +119,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const defaultImg = CATEGORY_DEFAULT_IMAGE[category] || '/products/salon/couch.jpg';
+    const defaultImg = CATEGORY_DEFAULT_IMAGE[category] || '/products/fauteuils/chair.jpg';
     const imgList = Array.isArray(images) && images.length > 0 
       ? images 
       : [image || defaultImg];

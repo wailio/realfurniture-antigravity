@@ -29,22 +29,22 @@ export default function HomePage() {
   const siteConfig = useSiteConfig();
 
   const categories = [
-    { name: 'Salle à manger', image: '/products/salle/sallesmanger.jpg', slug: 'salle-a-manger' },
-    { name: 'Canapés & Salons', image: '/products/salon/couch.jpg', slug: 'sofas' },
-    { name: 'Chambres & Suites', image: '/products/chambre/chmbr.jpg', slug: 'chambres' },
-    { name: 'Armoires & Dressings', image: '/products/armoire/armo.jpg', slug: 'armoire' },
-    { name: 'Accessoires', image: '/products/accessoire/other.jpg', slug: 'accessories' },
+    { name: 'Bureaux & Coiffeuses', image: '/products/coiffeuses/cof.jpg', slug: 'salle-a-manger' },
+    { name: 'Fauteuils & Chaises', image: '/products/fauteuils/chair.jpg', slug: 'sofas' },
+    { name: 'Chambres & Suites', image: '/products/chambre/sleep.jpg', slug: 'chambres' },
+    { name: 'Armoires & Dressings', image: '/products/armoire/armr.jpg', slug: 'armoire' },
+    { name: 'Commode', image: '/products/commode/com.jpg', slug: 'accessories' },
   ];
 
   const [productList, setProductList] = React.useState<any[]>(products);
 
   // 5 Showroom Showcase Background Images — starting strictly with '1bg-b' (hero-1.jpg)
   const heroImages = [
-    { src: '/hero/hero-1.jpg', alt: "Le Bardo Home — Salon d'angle modulable de prestige", label: "Salon Modulable" },
-    { src: '/hero/hero-2.jpg', alt: "Le Bardo Home — Canapés Chesterfield et marbre d'exception", label: "Chesterfield Luxe" },
-    { src: '/hero/hero-3.jpg', alt: "Le Bardo Home — Table à manger et finitions or", label: "Salle à Manger" },
-    { src: '/hero/hero-4.jpg', alt: "Le Bardo Home — Espace salle à manger contemporain avec miroir", label: "Espace Réception" },
-    { src: '/hero/hero-5.jpg', alt: "Le Bardo Home — Séjour complet et meuble TV haut de gamme", label: "Salon Séjour" },
+    { src: '/hero/hero-1.jpg', alt: "Le Bardo Home — Fauteuils d'exception et pièces design", label: "Fauteuils & Chaises" },
+    { src: '/hero/hero-2.jpg', alt: "Le Bardo Home — Chambres et mobilier contemporain d'exception", label: "Chambres & Suites" },
+    { src: '/hero/hero-3.jpg', alt: "Le Bardo Home — Bureaux, coiffeuses et finitions or", label: "Bureaux & Coiffeuses" },
+    { src: '/hero/hero-4.jpg', alt: "Le Bardo Home — Armoires sur-mesure et rangements nobles", label: "Armoires & Dressings" },
+    { src: '/hero/hero-5.jpg', alt: "Le Bardo Home — Commodes contemporaines et intérieur raffiné", label: "Commodes" },
   ];
 
   const [activeHeroIndex, setActiveHeroIndex] = React.useState(0);
@@ -168,7 +168,7 @@ export default function HomePage() {
               {/* Useful Subtitle (Max 3 lines, comfortable reading size) */}
               <div className="mb-5 max-w-xl">
                 <p className="text-[13.5px] sm:text-[14.5px] md:text-[15px] text-white/80 leading-relaxed font-light drop-shadow-sm line-clamp-3">
-                  Canapés d&apos;exception, chambres à coucher, armoires et mobilier sur-mesure façonnés pour sublimer votre intérieur au cœur de Sidi M&apos;Hamed (Alger).
+                  Chambres à coucher, armoires, commodes, fauteuils et coiffeuses sur-mesure façonnés pour sublimer votre intérieur au cœur de Sidi M&apos;Hamed (Alger).
                 </p>
               </div>
 

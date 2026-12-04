@@ -296,10 +296,11 @@ export function Footer() {
                 <ul className="space-y-3">
                   {[
                     { href: '/all-products', label: 'Tous les modèles' },
-                    { href: '/all-products?category=sofas', label: 'Canapés & Salons' },
-                    { href: '/all-products?category=salle-a-manger', label: 'Salles à manger' },
-                    { href: '/all-products?category=chambres', label: 'Chambres à coucher' },
+                    { href: '/all-products?category=sofas', label: 'Fauteuils & Chaises' },
+                    { href: '/all-products?category=salle-a-manger', label: 'Bureaux & Coiffeuses' },
+                    { href: '/all-products?category=chambres', label: 'Chambres & Suites' },
                     { href: '/all-products?category=armoire', label: 'Armoires & Dressings' },
+                    { href: '/all-products?category=accessories', label: 'Commode' },
                     { href: '/offers', label: 'Offres du moment' },
                   ].map((l) => (
                     <li key={l.href}>

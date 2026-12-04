@@ -44,7 +44,7 @@ export default function OffersPage() {
               </div>
               <div>
                 <h3 className="text-base font-bold text-neutral-900 mb-1">Jusqu&apos;à -16%</h3>
-                <p className="text-xs text-neutral-500 leading-relaxed">Sur une large sélection de canapés et chambres à coucher.</p>
+                <p className="text-xs text-neutral-500 leading-relaxed">Sur une large sélection de fauteuils, coiffeuses, armoires, commodes et chambres à coucher.</p>
               </div>
             </div>
           </LuxuryReveal>

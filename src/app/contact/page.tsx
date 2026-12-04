@@ -100,7 +100,7 @@ function ContactContent() {
             product.toLowerCase().includes(p.name.toLowerCase()) ||
             p.name.toLowerCase().includes(product.toLowerCase())
         );
-        setProductThumbnail(image || matched?.image || '/products/salon/aa.jpg');
+        setProductThumbnail(image || matched?.image || '/products/fauteuils/chair.jpg');
         setProductDisplayName(matched?.name || product);
       }
       setFormData((prev) => ({

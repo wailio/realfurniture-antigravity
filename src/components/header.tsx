@@ -62,11 +62,11 @@ export function Header({ theme = 'overlay', sticky = false }: HeaderProps) {
   }, []);
 
   const categories = [
-    { name: 'Salle à manger', href: '/all-products?category=salle-a-manger' },
-    { name: 'Canapés & Salons', href: '/all-products?category=sofas' },
+    { name: 'Bureaux & Coiffeuses', href: '/all-products?category=salle-a-manger' },
+    { name: 'Fauteuils & Chaises', href: '/all-products?category=sofas' },
     { name: 'Chambres & Suites', href: '/all-products?category=chambres' },
     { name: 'Armoires & Dressings', href: '/all-products?category=armoire' },
-    { name: 'Accessoires & Décoration', href: '/all-products?category=accessories' },
+    { name: 'Commode', href: '/all-products?category=accessories' },
   ];
 
   return (

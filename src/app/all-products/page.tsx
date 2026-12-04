@@ -12,11 +12,11 @@ import { formatPrice, Product } from '@/lib/products';
 /* ─── Category config ─────────────────────────────────── */
 const CATEGORIES_CONFIG = [
   { slug: 'all',           label: 'Toute la collection',    count: 0 },
-  { slug: 'salle-a-manger',label: 'Salle à manger',         count: 0 },
-  { slug: 'sofas',         label: 'Canapés & Salons',       count: 0 },
+  { slug: 'salle-a-manger',label: 'Bureaux & Coiffeuses',   count: 0 },
+  { slug: 'sofas',         label: 'Fauteuils & Chaises',    count: 0 },
   { slug: 'chambres',      label: 'Chambres & Suites',      count: 0 },
   { slug: 'armoire',       label: 'Armoires & Dressings',   count: 0 },
-  { slug: 'accessories',   label: 'Tables Basses & Déco',   count: 0 },
+  { slug: 'accessories',   label: 'Commode',                count: 0 },
 ];
 
 const SORT_OPTIONS = [
@@ -30,6 +30,9 @@ const SORT_OPTIONS = [
 function resolveCat(raw: string | null): string {
   if (!raw) return 'all';
   const c = raw.trim().toLowerCase();
+  if (c === 'fauteuils' || c === 'chaises' || c === 'chair') return 'sofas';
+  if (c === 'bureaux' || c === 'coiffeuses' || c === 'cof') return 'salle-a-manger';
+  if (c === 'commode' || c === 'commodes' || c === 'com') return 'accessories';
   for (const cat of CATEGORIES_CONFIG) {
     if (cat.slug === c) return cat.slug;
   }

@@ -12,27 +12,27 @@ interface ArtHomeRoomsAndFeaturedProps {
 
 const ROOMS = [
   {
-    title: 'Salle à Manger',
-    count: 56,
-    image: '/arthome-rooms/dining-room.jpg',
+    title: 'Bureaux & Coiffeuses',
+    count: 14,
+    image: '/products/coiffeuses/cof.jpg',
     slug: 'salle-a-manger',
   },
   {
-    title: 'Chambre à Coucher',
-    count: 2,
-    image: '/arthome-rooms/bedroom.jpg',
+    title: 'Chambres & Suites',
+    count: 18,
+    image: '/products/chambre/sleep.jpg',
     slug: 'chambres',
   },
   {
-    title: 'Espace Extérieur',
-    count: 1,
-    image: '/arthome-rooms/outdoor.jpg',
+    title: 'Commode',
+    count: 12,
+    image: '/products/commode/com.jpg',
     slug: 'accessories',
   },
   {
-    title: 'Salon & Séjour',
-    count: 97,
-    image: '/arthome-rooms/living-room.jpg',
+    title: 'Fauteuils & Chaises',
+    count: 24,
+    image: '/products/fauteuils/chair.jpg',
     slug: 'sofas',
   },
 ];
