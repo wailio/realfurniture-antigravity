@@ -279,7 +279,7 @@ export default function AboutPage() {
           <LuxuryReveal variant="left">
             <div className="relative group overflow-hidden aspect-[4/3] shadow-xl bg-neutral-100">
               <Image
-                src={siteConfig.about_image || '/images/locationim.jpg'}
+                src={siteConfig.about_image || '/images/bardo-showroom.jpg'}
                 alt="Showroom Le Bardo Home — Sidi M'Hamed"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"

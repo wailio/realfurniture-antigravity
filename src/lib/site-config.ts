@@ -100,7 +100,7 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
   about_histoire: "Fondée avec la vision d'offrir un mobilier d'excellence en Algérie, Le Bardo Home s'impose comme une référence incontournable de l'ameublement et de la décoration à Alger.",
   about_histoire_2: "Chaque collection est le fruit d'un dialogue entre notre savoir-faire et les grands courants du design international.",
   about_histoire_3: "Nous sélectionnons rigoureusement nos matériaux pour vous offrir durabilité, confort et raffinement au quotidien.",
-  about_image: '/images/locationim.jpg',
+  about_image: '/images/bardo-showroom.jpg',
 
   valeur_1_title: 'Excellence',
   valeur_1_text: 'Chaque pièce est fabriquée avec les meilleurs matériaux et un savoir-faire artisanal exceptionnel.',
