@@ -34,9 +34,34 @@ const sora = Sora({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://realfurniture-antigravity.pages.dev"),
+  applicationName: "Le Bardo Home",
   title: "Le Bardo Home | Mobilier & Design d'Exception · Sidi M'Hamed, Alger",
   description:
     "Le Bardo Home à Sidi M'Hamed, Alger : Chambres à coucher, armoires, commodes, fauteuils et coiffeuses d'exception façonnés pour sublimer vos intérieurs.",
+  openGraph: {
+    type: "website",
+    locale: "fr_DZ",
+    siteName: "Le Bardo Home",
+    title: "Le Bardo Home | Mobilier & Design d'Exception · Sidi M'Hamed, Alger",
+    description:
+      "Le Bardo Home à Sidi M'Hamed, Alger : Chambres à coucher, armoires, commodes, fauteuils et coiffeuses d'exception façonnés pour sublimer vos intérieurs.",
+    images: [
+      {
+        url: "/images/bardo-showroom.jpg",
+        width: 1024,
+        height: 667,
+        alt: "Showroom Le Bardo Home — Sidi M'Hamed, Alger",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Le Bardo Home | Mobilier & Design d'Exception · Sidi M'Hamed, Alger",
+    description:
+      "Le Bardo Home à Sidi M'Hamed, Alger : Chambres à coucher, armoires, commodes, fauteuils et coiffeuses d'exception façonnés pour sublimer vos intérieurs.",
+    images: ["/images/bardo-showroom.jpg"],
+  },
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },

@@ -123,8 +123,8 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
   logo_url: '/taskbarlogo.png',
 
   meta_title: "Le Bardo Home | Mobilier & Design d'Exception · Sidi M'Hamed, Alger",
-  meta_description: "Le Bardo Home à Sidi M'Hamed, Alger : Chambres à coucher, salons, armoires et mobilier haut de gamme façonnés pour sublimer vos intérieurs.",
-  og_image: '/hero/hero-1.jpg',
+  meta_description: "Le Bardo Home à Sidi M'Hamed, Alger : Chambres à coucher, armoires, commodes, fauteuils et coiffeuses d'exception façonnés pour sublimer vos intérieurs.",
+  og_image: '/images/bardo-showroom.jpg',
 }
 
 export const PUBLIC_SITE_CONFIG_STORAGE_URL =
