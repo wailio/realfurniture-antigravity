@@ -1,16 +1,8 @@
 'use client';
 
 import React from 'react';
-import { Instagram, Facebook, ArrowUpRight } from 'lucide-react';
+import { Instagram, ArrowUpRight } from 'lucide-react';
 import { LuxuryReveal } from '@/components/luxury-reveal';
-
-function TikTokIcon({ className = 'w-5 h-5' }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
-      <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298-.002.595.042.88.13V9.4a6.33 6.33 0 0 0-.88-.06 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.75a8.28 8.28 0 0 0 4.77 1.5V6.8a4.83 4.83 0 0 1-1-.11Z" />
-    </svg>
-  );
-}
 
 interface StoryItem {
   id: string;
@@ -23,26 +15,26 @@ interface StoryItem {
 
 const stories: StoryItem[] = [
   {
-    id: 'facebook',
-    name: 'Facebook',
-    handle: 'facebook.com',
-    video: '/videos/fb-vd.mp4',
-    icon: Facebook,
-    link: 'https://www.facebook.com',
-  },
-  {
-    id: 'tiktok',
-    name: 'TikTok',
-    handle: 'tiktok.com',
-    video: '/videos/tktk-vd.mp4',
-    icon: TikTokIcon,
-    link: 'https://www.tiktok.com',
-  },
-  {
-    id: 'instagram',
+    id: 'insta-1',
     name: 'Instagram',
     handle: '@lebardohome',
-    video: '/videos/insta-vd.mp4',
+    video: '/videos/vd1.mp4',
+    icon: Instagram,
+    link: 'https://www.instagram.com/lebardohome/',
+  },
+  {
+    id: 'insta-2',
+    name: 'Instagram',
+    handle: '@lebardohome',
+    video: '/videos/vd2.mp4',
+    icon: Instagram,
+    link: 'https://www.instagram.com/lebardohome/',
+  },
+  {
+    id: 'insta-3',
+    name: 'Instagram',
+    handle: '@lebardohome',
+    video: '/videos/vd3.mp4',
     icon: Instagram,
     link: 'https://www.instagram.com/lebardohome/',
   },
